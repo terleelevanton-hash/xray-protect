@@ -1,0 +1,25 @@
+[Unit]
+Description=Xray-protect web panel
+Documentation=https://github.com/xray-protect/xray-protect
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# Пользователь создаётся скриптом install.sh:
+#   useradd --system --home @DATA_DIR@ --shell /usr/sbin/nologin xrayprotect
+User=xrayprotect
+Group=xrayprotect
+WorkingDirectory=@DATA_DIR@
+ExecStart=/usr/local/bin/xray-protect-panel -dir @DATA_DIR@/data -listen 0.0.0.0:@PANEL_PORT@
+Restart=on-failure
+RestartSec=3
+LimitNOFILE=1048576
+# Безопасность
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=@DATA_DIR@
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
