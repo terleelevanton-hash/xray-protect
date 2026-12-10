@@ -94,7 +94,8 @@ func Validate(raw []byte) error {
 	return nil
 }
 
-// EnsureManaged injects sections owned by the panel (stats) when absent.
+// EnsureManaged injects sections owned by the panel (stats counters and
+// the policy switches that enable them) when absent.
 func EnsureManaged(raw []byte) ([]byte, error) {
 	var m map[string]any
 	if err := json.Unmarshal(raw, &m); err != nil {
@@ -102,6 +103,39 @@ func EnsureManaged(raw []byte) ([]byte, error) {
 	}
 	if _, ok := m["stats"]; !ok {
 		m["stats"] = map[string]any{}
+	}
+	// Traffic counters are recorded only when the policy enables them.
+	pol, _ := m["policy"].(map[string]any)
+	if pol == nil {
+		pol = map[string]any{}
+		m["policy"] = pol
+	}
+	sys, _ := pol["system"].(map[string]any)
+	if sys == nil {
+		sys = map[string]any{}
+		pol["system"] = sys
+	}
+	if _, ok := sys["statsInboundUplink"]; !ok {
+		sys["statsInboundUplink"] = true
+	}
+	if _, ok := sys["statsInboundDownlink"]; !ok {
+		sys["statsInboundDownlink"] = true
+	}
+	levels, _ := pol["levels"].(map[string]any)
+	if levels == nil {
+		levels = map[string]any{}
+		pol["levels"] = levels
+	}
+	lv0, _ := levels["0"].(map[string]any)
+	if lv0 == nil {
+		lv0 = map[string]any{}
+		levels["0"] = lv0
+	}
+	if _, ok := lv0["statsUserUplink"]; !ok {
+		lv0["statsUserUplink"] = true
+	}
+	if _, ok := lv0["statsUserDownlink"]; !ok {
+		lv0["statsUserDownlink"] = true
 	}
 	out, err := json.MarshalIndent(m, "", "  ")
 	if err != nil {
