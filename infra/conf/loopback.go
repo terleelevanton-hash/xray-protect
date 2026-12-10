@@ -1,8 +1,8 @@
 package conf
 
 import (
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/proxy/loopback"
+	"github.com/xray-protect/xray-protect/common/errors"
+	"github.com/xray-protect/xray-protect/proxy/loopback"
 	"google.golang.org/protobuf/proto"
 )
 

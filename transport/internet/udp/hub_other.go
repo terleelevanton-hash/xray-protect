@@ -3,7 +3,7 @@
 package udp
 
 import (
-	"github.com/xtls/xray-core/common/net"
+	"github.com/xray-protect/xray-protect/common/net"
 )
 
 func RetrieveOriginalDest(oob []byte) net.Destination {

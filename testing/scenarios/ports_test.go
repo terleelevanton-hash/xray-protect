@@ -7,7 +7,7 @@ import (
 	"sync"
 	"testing"
 
-	xnet "github.com/xtls/xray-core/common/net"
+	xnet "github.com/xray-protect/xray-protect/common/net"
 )
 
 var (

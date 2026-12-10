@@ -6,10 +6,10 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/features/dns"
-	"github.com/xtls/xray-core/transport/internet"
+	"github.com/xray-protect/xray-protect/common/errors"
+	"github.com/xray-protect/xray-protect/common/net"
+	"github.com/xray-protect/xray-protect/features/dns"
+	"github.com/xray-protect/xray-protect/transport/internet"
 )
 
 // Client is an implementation of dns.Client, which queries localhost for DNS.

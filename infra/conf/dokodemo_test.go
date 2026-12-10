@@ -3,9 +3,9 @@ package conf_test
 import (
 	"testing"
 
-	"github.com/xtls/xray-core/common/net"
-	. "github.com/xtls/xray-core/infra/conf"
-	"github.com/xtls/xray-core/proxy/dokodemo"
+	"github.com/xray-protect/xray-protect/common/net"
+	. "github.com/xray-protect/xray-protect/infra/conf"
+	"github.com/xray-protect/xray-protect/proxy/dokodemo"
 )
 
 func TestDokodemoConfig(t *testing.T) {

@@ -7,9 +7,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/common/net"
-	. "github.com/xtls/xray-core/common/protocol/http"
+	"github.com/xray-protect/xray-protect/common"
+	"github.com/xray-protect/xray-protect/common/net"
+	. "github.com/xray-protect/xray-protect/common/protocol/http"
 )
 
 func TestApplyTrustedXForwardedFor(t *testing.T) {

@@ -6,9 +6,9 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/geodata/strmatcher"
-	"github.com/xtls/xray-core/common/utils"
+	"github.com/xray-protect/xray-protect/common/errors"
+	"github.com/xray-protect/xray-protect/common/geodata/strmatcher"
+	"github.com/xray-protect/xray-protect/common/utils"
 )
 
 type DomainMatcher interface {

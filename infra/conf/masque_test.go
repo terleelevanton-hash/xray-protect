@@ -11,12 +11,12 @@ import (
 	"encoding/pem"
 	"testing"
 
-	"github.com/xtls/xray-core/common/protocol"
-	"github.com/xtls/xray-core/common/serial"
-	. "github.com/xtls/xray-core/infra/conf"
-	masqueproxy "github.com/xtls/xray-core/proxy/masque"
-	"github.com/xtls/xray-core/transport/internet/masque"
-	"github.com/xtls/xray-core/transport/internet/splithttp"
+	"github.com/xray-protect/xray-protect/common/protocol"
+	"github.com/xray-protect/xray-protect/common/serial"
+	. "github.com/xray-protect/xray-protect/infra/conf"
+	masqueproxy "github.com/xray-protect/xray-protect/proxy/masque"
+	"github.com/xray-protect/xray-protect/transport/internet/masque"
+	"github.com/xray-protect/xray-protect/transport/internet/splithttp"
 )
 
 func defaultMasqueXmux() *splithttp.XmuxConfig {

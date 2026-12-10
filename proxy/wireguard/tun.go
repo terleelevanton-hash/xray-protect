@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/xtls/xray-core/common/net"
+	"github.com/xray-protect/xray-protect/common/net"
 )
 
 func CalculateInterfaceName(name string) (tunName string) {

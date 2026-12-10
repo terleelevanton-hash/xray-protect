@@ -4,10 +4,10 @@ import (
 	"context"
 	"reflect"
 
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/common/net/cnc"
-	"github.com/xtls/xray-core/transport/internet/finalmask"
+	"github.com/xray-protect/xray-protect/common"
+	"github.com/xray-protect/xray-protect/common/net"
+	"github.com/xray-protect/xray-protect/common/net/cnc"
+	"github.com/xray-protect/xray-protect/transport/internet/finalmask"
 )
 
 // MemoryStreamConfig is a parsed form of StreamConfig. It is used to reduce the number of Protobuf parses.

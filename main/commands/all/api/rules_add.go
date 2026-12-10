@@ -3,11 +3,11 @@ package api
 import (
 	"fmt"
 
-	routerService "github.com/xtls/xray-core/app/router/command"
-	cserial "github.com/xtls/xray-core/common/serial"
-	"github.com/xtls/xray-core/infra/conf"
-	"github.com/xtls/xray-core/infra/conf/serial"
-	"github.com/xtls/xray-core/main/commands/base"
+	routerService "github.com/xray-protect/xray-protect/app/router/command"
+	cserial "github.com/xray-protect/xray-protect/common/serial"
+	"github.com/xray-protect/xray-protect/infra/conf"
+	"github.com/xray-protect/xray-protect/infra/conf/serial"
+	"github.com/xray-protect/xray-protect/main/commands/base"
 )
 
 var cmdAddRules = &base.Command{

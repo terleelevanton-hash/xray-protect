@@ -15,12 +15,12 @@ import (
 	"testing"
 	"time"
 
-	xlog "github.com/xtls/xray-core/common/log"
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/transport/internet"
-	"github.com/xtls/xray-core/transport/internet/splithttp"
-	"github.com/xtls/xray-core/transport/internet/stat"
-	"github.com/xtls/xray-core/transport/internet/tls"
+	xlog "github.com/xray-protect/xray-protect/common/log"
+	"github.com/xray-protect/xray-protect/common/net"
+	"github.com/xray-protect/xray-protect/transport/internet"
+	"github.com/xray-protect/xray-protect/transport/internet/splithttp"
+	"github.com/xray-protect/xray-protect/transport/internet/stat"
+	"github.com/xray-protect/xray-protect/transport/internet/tls"
 )
 
 type testLogHandler struct{}

@@ -4,7 +4,7 @@ import (
 	"reflect"
 	"testing"
 
-	. "github.com/xtls/xray-core/common/geodata/strmatcher"
+	. "github.com/xray-protect/xray-protect/common/geodata/strmatcher"
 )
 
 func TestDomainMatcherGroup(t *testing.T) {

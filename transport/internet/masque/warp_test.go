@@ -23,11 +23,11 @@ import (
 	"github.com/apernet/quic-go"
 	"github.com/apernet/quic-go/http3"
 	"github.com/apernet/quic-go/quicvarint"
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/transport/internet"
-	"github.com/xtls/xray-core/transport/internet/masque/connectip"
-	"github.com/xtls/xray-core/transport/internet/stat"
-	"github.com/xtls/xray-core/transport/internet/tls"
+	"github.com/xray-protect/xray-protect/common/net"
+	"github.com/xray-protect/xray-protect/transport/internet"
+	"github.com/xray-protect/xray-protect/transport/internet/masque/connectip"
+	"github.com/xray-protect/xray-protect/transport/internet/stat"
+	"github.com/xray-protect/xray-protect/transport/internet/tls"
 	"golang.org/x/net/http2"
 )
 

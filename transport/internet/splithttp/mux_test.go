@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	. "github.com/xtls/xray-core/transport/internet/splithttp"
+	. "github.com/xray-protect/xray-protect/transport/internet/splithttp"
 )
 
 type fakeRoundTripper struct{}

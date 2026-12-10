@@ -13,9 +13,9 @@ import (
 
 	utls "github.com/refraction-networking/utls"
 
-	"github.com/xtls/xray-core/common/utils"
-	"github.com/xtls/xray-core/main/commands/base"
-	. "github.com/xtls/xray-core/transport/internet/tls"
+	"github.com/xray-protect/xray-protect/common/utils"
+	"github.com/xray-protect/xray-protect/main/commands/base"
+	. "github.com/xray-protect/xray-protect/transport/internet/tls"
 )
 
 // cmdPing is the tls ping command

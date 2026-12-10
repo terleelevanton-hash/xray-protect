@@ -6,10 +6,10 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/common/utils"
-	"github.com/xtls/xray-core/transport/internet/masque/connectip"
-	"github.com/xtls/xray-core/transport/internet/tls"
+	"github.com/xray-protect/xray-protect/common/net"
+	"github.com/xray-protect/xray-protect/common/utils"
+	"github.com/xray-protect/xray-protect/transport/internet/masque/connectip"
+	"github.com/xray-protect/xray-protect/transport/internet/tls"
 )
 
 func TestUsesHTTP2(t *testing.T) {

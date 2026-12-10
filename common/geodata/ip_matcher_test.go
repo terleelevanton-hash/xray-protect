@@ -7,8 +7,8 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/xtls/xray-core/common"
-	xnet "github.com/xtls/xray-core/common/net"
+	"github.com/xray-protect/xray-protect/common"
+	xnet "github.com/xray-protect/xray-protect/common/net"
 )
 
 func buildIPMatcher(rawRules ...string) IPMatcher {

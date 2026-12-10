@@ -9,8 +9,8 @@ import (
 	"os"
 	"text/tabwriter"
 
-	"github.com/xtls/xray-core/main/commands/base"
-	. "github.com/xtls/xray-core/transport/internet/tls"
+	"github.com/xray-protect/xray-protect/main/commands/base"
+	. "github.com/xray-protect/xray-protect/transport/internet/tls"
 )
 
 var cmdHash = &base.Command{

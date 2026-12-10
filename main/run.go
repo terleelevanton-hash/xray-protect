@@ -14,12 +14,12 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/xtls/xray-core/common/cmdarg"
-	"github.com/xtls/xray-core/common/errors"
-	clog "github.com/xtls/xray-core/common/log"
-	"github.com/xtls/xray-core/common/platform"
-	"github.com/xtls/xray-core/core"
-	"github.com/xtls/xray-core/main/commands/base"
+	"github.com/xray-protect/xray-protect/common/cmdarg"
+	"github.com/xray-protect/xray-protect/common/errors"
+	clog "github.com/xray-protect/xray-protect/common/log"
+	"github.com/xray-protect/xray-protect/common/platform"
+	"github.com/xray-protect/xray-protect/core"
+	"github.com/xray-protect/xray-protect/main/commands/base"
 )
 
 var cmdRun = &base.Command{

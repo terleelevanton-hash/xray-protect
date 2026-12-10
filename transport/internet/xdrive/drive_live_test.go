@@ -18,7 +18,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/xtls/xray-core/transport/internet"
+	"github.com/xray-protect/xray-protect/transport/internet"
 )
 
 const liveSecretsEnv = "XRAY_XDRIVE_DRIVE_SECRETS"

@@ -3,19 +3,19 @@ package shadowsocks_2022
 import (
 	"context"
 
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/common/buf"
-	c "github.com/xtls/xray-core/common/ctx"
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/log"
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/common/session"
-	"github.com/xtls/xray-core/common/signal"
-	"github.com/xtls/xray-core/features/policy"
-	"github.com/xtls/xray-core/features/routing"
-	"github.com/xtls/xray-core/proxy"
-	"github.com/xtls/xray-core/transport"
-	"github.com/xtls/xray-core/transport/internet/stat"
+	"github.com/xray-protect/xray-protect/common"
+	"github.com/xray-protect/xray-protect/common/buf"
+	c "github.com/xray-protect/xray-protect/common/ctx"
+	"github.com/xray-protect/xray-protect/common/errors"
+	"github.com/xray-protect/xray-protect/common/log"
+	"github.com/xray-protect/xray-protect/common/net"
+	"github.com/xray-protect/xray-protect/common/session"
+	"github.com/xray-protect/xray-protect/common/signal"
+	"github.com/xray-protect/xray-protect/features/policy"
+	"github.com/xray-protect/xray-protect/features/routing"
+	"github.com/xray-protect/xray-protect/proxy"
+	"github.com/xray-protect/xray-protect/transport"
+	"github.com/xray-protect/xray-protect/transport/internet/stat"
 )
 
 func (s *ServerUDPSession) UpdateConn(conn stat.Connection) {

@@ -3,7 +3,7 @@ package tcp
 import (
 	"net/http"
 
-	"github.com/xtls/xray-core/common/net"
+	"github.com/xray-protect/xray-protect/common/net"
 )
 
 type Server struct {

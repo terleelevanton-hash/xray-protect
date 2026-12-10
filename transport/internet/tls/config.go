@@ -14,13 +14,13 @@ import (
 	"sync"
 	"time"
 
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/common/ocsp"
-	"github.com/xtls/xray-core/common/platform/filesystem"
-	"github.com/xtls/xray-core/common/protocol/tls/cert"
-	"github.com/xtls/xray-core/common/task"
-	"github.com/xtls/xray-core/transport/internet"
+	"github.com/xray-protect/xray-protect/common/errors"
+	"github.com/xray-protect/xray-protect/common/net"
+	"github.com/xray-protect/xray-protect/common/ocsp"
+	"github.com/xray-protect/xray-protect/common/platform/filesystem"
+	"github.com/xray-protect/xray-protect/common/protocol/tls/cert"
+	"github.com/xray-protect/xray-protect/common/task"
+	"github.com/xray-protect/xray-protect/transport/internet"
 	"golang.org/x/crypto/x509roots/fallback/bundle"
 )
 

@@ -10,10 +10,10 @@ import (
 	"strings"
 	"testing"
 
-	commongeodata "github.com/xtls/xray-core/common/geodata"
-	xlua "github.com/xtls/xray-core/common/lua"
-	"github.com/xtls/xray-core/common/serial"
-	"github.com/xtls/xray-core/core"
+	commongeodata "github.com/xray-protect/xray-protect/common/geodata"
+	xlua "github.com/xray-protect/xray-protect/common/lua"
+	"github.com/xray-protect/xray-protect/common/serial"
+	"github.com/xray-protect/xray-protect/core"
 	"github.com/yuin/gopher-lua/parse"
 	"google.golang.org/protobuf/proto"
 )

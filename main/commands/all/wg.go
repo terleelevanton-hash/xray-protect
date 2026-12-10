@@ -1,7 +1,7 @@
 package all
 
 import (
-	"github.com/xtls/xray-core/main/commands/base"
+	"github.com/xray-protect/xray-protect/main/commands/base"
 )
 
 var cmdWG = &base.Command{

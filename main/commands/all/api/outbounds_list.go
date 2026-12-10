@@ -1,8 +1,8 @@
 package api
 
 import (
-	handlerService "github.com/xtls/xray-core/app/proxyman/command"
-	"github.com/xtls/xray-core/main/commands/base"
+	handlerService "github.com/xray-protect/xray-protect/app/proxyman/command"
+	"github.com/xray-protect/xray-protect/main/commands/base"
 )
 
 var cmdListOutbounds = &base.Command{

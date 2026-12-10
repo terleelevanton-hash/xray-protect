@@ -3,7 +3,7 @@ package signal_test
 import (
 	"testing"
 
-	. "github.com/xtls/xray-core/common/signal"
+	. "github.com/xray-protect/xray-protect/common/signal"
 )
 
 func TestNotifierSignal(t *testing.T) {

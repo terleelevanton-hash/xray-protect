@@ -8,15 +8,15 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/xtls/xray-core/common/buf"
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/common/net/cnc"
-	"github.com/xtls/xray-core/common/protocol/dns"
-	"github.com/xtls/xray-core/common/session"
-	dns_feature "github.com/xtls/xray-core/features/dns"
-	"github.com/xtls/xray-core/features/routing"
-	"github.com/xtls/xray-core/transport/internet"
+	"github.com/xray-protect/xray-protect/common/buf"
+	"github.com/xray-protect/xray-protect/common/errors"
+	"github.com/xray-protect/xray-protect/common/net"
+	"github.com/xray-protect/xray-protect/common/net/cnc"
+	"github.com/xray-protect/xray-protect/common/protocol/dns"
+	"github.com/xray-protect/xray-protect/common/session"
+	dns_feature "github.com/xray-protect/xray-protect/features/dns"
+	"github.com/xray-protect/xray-protect/features/routing"
+	"github.com/xray-protect/xray-protect/transport/internet"
 )
 
 // TCPNameServer implemented DNS over TCP (RFC7766).

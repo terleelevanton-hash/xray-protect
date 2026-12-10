@@ -4,7 +4,7 @@ import (
 	"crypto/cipher"
 	"io"
 
-	"github.com/xtls/xray-core/common/buf"
+	"github.com/xray-protect/xray-protect/common/buf"
 )
 
 type CryptionReader struct {

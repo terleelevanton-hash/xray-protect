@@ -1,4 +1,4 @@
-module github.com/xtls/xray-core
+module github.com/xray-protect/xray-protect
 
 go 1.27
 

@@ -3,7 +3,7 @@ package tls_test
 import (
 	"testing"
 
-	. "github.com/xtls/xray-core/common/protocol/tls"
+	. "github.com/xray-protect/xray-protect/common/protocol/tls"
 )
 
 func TestTLSHeaders(t *testing.T) {

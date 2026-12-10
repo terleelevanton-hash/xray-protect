@@ -5,7 +5,7 @@ import (
 	"net/netip"
 	"testing"
 
-	"github.com/xtls/xray-core/transport/internet"
+	"github.com/xray-protect/xray-protect/transport/internet"
 )
 
 func TestSkippedDNSServers(t *testing.T) {

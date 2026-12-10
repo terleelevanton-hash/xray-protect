@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/xtls/xray-core/common"
+	"github.com/xray-protect/xray-protect/common"
 	"golang.org/x/crypto/blake2b"
 )
 

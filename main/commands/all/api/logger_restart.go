@@ -1,8 +1,8 @@
 package api
 
 import (
-	logService "github.com/xtls/xray-core/app/log/command"
-	"github.com/xtls/xray-core/main/commands/base"
+	logService "github.com/xray-protect/xray-protect/app/log/command"
+	"github.com/xray-protect/xray-protect/main/commands/base"
 )
 
 var cmdRestartLogger = &base.Command{

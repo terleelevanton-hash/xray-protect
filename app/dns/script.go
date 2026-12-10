@@ -3,12 +3,12 @@ package dns
 import (
 	"time"
 
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/geodata"
-	"github.com/xtls/xray-core/common/log"
-	xlua "github.com/xtls/xray-core/common/lua"
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/features/dns"
+	"github.com/xray-protect/xray-protect/common/errors"
+	"github.com/xray-protect/xray-protect/common/geodata"
+	"github.com/xray-protect/xray-protect/common/log"
+	xlua "github.com/xray-protect/xray-protect/common/lua"
+	"github.com/xray-protect/xray-protect/common/net"
+	"github.com/xray-protect/xray-protect/features/dns"
 	lua "github.com/yuin/gopher-lua"
 )
 

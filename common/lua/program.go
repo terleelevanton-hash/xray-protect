@@ -9,9 +9,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/xtls/xray-core/common/base64"
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/platform/filesystem"
+	"github.com/xray-protect/xray-protect/common/base64"
+	"github.com/xray-protect/xray-protect/common/errors"
+	"github.com/xray-protect/xray-protect/common/platform/filesystem"
 	glua "github.com/yuin/gopher-lua"
 	"github.com/yuin/gopher-lua/parse"
 )

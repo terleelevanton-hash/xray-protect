@@ -3,14 +3,14 @@ package loopback
 import (
 	"context"
 
-	proxyman "github.com/xtls/xray-core/app/proxyman"
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/session"
-	"github.com/xtls/xray-core/core"
-	"github.com/xtls/xray-core/features/routing"
-	"github.com/xtls/xray-core/transport"
-	"github.com/xtls/xray-core/transport/internet"
+	proxyman "github.com/xray-protect/xray-protect/app/proxyman"
+	"github.com/xray-protect/xray-protect/common"
+	"github.com/xray-protect/xray-protect/common/errors"
+	"github.com/xray-protect/xray-protect/common/session"
+	"github.com/xray-protect/xray-protect/core"
+	"github.com/xray-protect/xray-protect/features/routing"
+	"github.com/xray-protect/xray-protect/transport"
+	"github.com/xray-protect/xray-protect/transport/internet"
 )
 
 type Loopback struct {

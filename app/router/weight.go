@@ -7,7 +7,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/xtls/xray-core/common/errors"
+	"github.com/xray-protect/xray-protect/common/errors"
 )
 
 type weightScaler func(value, weight float64) float64

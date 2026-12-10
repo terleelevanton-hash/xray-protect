@@ -5,9 +5,9 @@ import (
 	"testing"
 	"time"
 
-	. "github.com/xtls/xray-core/app/policy"
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/features/policy"
+	. "github.com/xray-protect/xray-protect/app/policy"
+	"github.com/xray-protect/xray-protect/common"
+	"github.com/xray-protect/xray-protect/features/policy"
 )
 
 func TestPolicy(t *testing.T) {

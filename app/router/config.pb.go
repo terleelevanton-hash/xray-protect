@@ -7,9 +7,9 @@
 package router
 
 import (
-	geodata "github.com/xtls/xray-core/common/geodata"
-	net "github.com/xtls/xray-core/common/net"
-	serial "github.com/xtls/xray-core/common/serial"
+	geodata "github.com/xray-protect/xray-protect/common/geodata"
+	net "github.com/xray-protect/xray-protect/common/net"
+	serial "github.com/xray-protect/xray-protect/common/serial"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	reflect "reflect"

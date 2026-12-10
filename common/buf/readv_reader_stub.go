@@ -6,7 +6,7 @@ import (
 	"io"
 	"syscall"
 
-	"github.com/xtls/xray-core/features/stats"
+	"github.com/xray-protect/xray-protect/features/stats"
 )
 
 func useReadV() bool {

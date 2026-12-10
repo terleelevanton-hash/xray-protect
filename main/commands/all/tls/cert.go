@@ -8,10 +8,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/common/protocol/tls/cert"
-	"github.com/xtls/xray-core/common/task"
-	"github.com/xtls/xray-core/main/commands/base"
+	"github.com/xray-protect/xray-protect/common"
+	"github.com/xray-protect/xray-protect/common/protocol/tls/cert"
+	"github.com/xray-protect/xray-protect/common/task"
+	"github.com/xray-protect/xray-protect/main/commands/base"
 )
 
 // cmdCert is the tls cert command
@@ -57,8 +57,8 @@ var (
 		return true
 	}()
 
-	certCommonName   = cmdCert.Flag.String("name", "Xray Inc", "The common name of this certificate")
-	certOrganization = cmdCert.Flag.String("org", "Xray Inc", "Organization of the certificate")
+	certCommonName   = cmdCert.Flag.String("name", "Xray-protect Inc", "The common name of this certificate")
+	certOrganization = cmdCert.Flag.String("org", "Xray-protect Inc", "Organization of the certificate")
 	certIsCA         = cmdCert.Flag.Bool("ca", false, "Whether this certificate is a CA")
 	certJSONOutput   = cmdCert.Flag.Bool("json", true, "Print certificate in JSON format")
 	certFileOutput   = cmdCert.Flag.String("file", "", "Save certificate in file.")

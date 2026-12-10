@@ -6,9 +6,9 @@ import (
 	"os"
 	"time"
 
-	"github.com/xtls/xray-core/common/platform"
-	"github.com/xtls/xray-core/common/signal/done"
-	"github.com/xtls/xray-core/common/signal/semaphore"
+	"github.com/xray-protect/xray-protect/common/platform"
+	"github.com/xray-protect/xray-protect/common/signal/done"
+	"github.com/xray-protect/xray-protect/common/signal/semaphore"
 )
 
 // Writer is the interface for writing logs.

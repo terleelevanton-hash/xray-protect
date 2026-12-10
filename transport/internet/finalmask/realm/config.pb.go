@@ -7,7 +7,7 @@
 package realm
 
 import (
-	tls "github.com/xtls/xray-core/transport/internet/tls"
+	tls "github.com/xray-protect/xray-protect/transport/internet/tls"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	reflect "reflect"

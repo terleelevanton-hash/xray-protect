@@ -7,8 +7,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/xtls/xray-core/common"
-	. "github.com/xtls/xray-core/common/geodata/strmatcher"
+	"github.com/xray-protect/xray-protect/common"
+	. "github.com/xray-protect/xray-protect/common/geodata/strmatcher"
 )
 
 func TestMphMatcherGroup(t *testing.T) {

@@ -7,10 +7,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/xtls/xray-core/common/geodata"
-	"github.com/xtls/xray-core/common/net"
-	featureDNS "github.com/xtls/xray-core/features/dns"
-	"github.com/xtls/xray-core/features/dns/localdns"
+	"github.com/xray-protect/xray-protect/common/geodata"
+	"github.com/xray-protect/xray-protect/common/net"
+	featureDNS "github.com/xray-protect/xray-protect/features/dns"
+	"github.com/xray-protect/xray-protect/features/dns/localdns"
 	lua "github.com/yuin/gopher-lua"
 )
 

@@ -1,8 +1,8 @@
 package api
 
 import (
-	statsService "github.com/xtls/xray-core/app/stats/command"
-	"github.com/xtls/xray-core/main/commands/base"
+	statsService "github.com/xray-protect/xray-protect/app/stats/command"
+	"github.com/xray-protect/xray-protect/main/commands/base"
 )
 
 var cmdOnlineStats = &base.Command{

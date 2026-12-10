@@ -10,8 +10,8 @@ import (
 	"time"
 
 	"github.com/stretchr/testify/require"
-	"github.com/xtls/xray-core/transport/internet/stat"
-	"github.com/xtls/xray-core/transport/internet/tls"
+	"github.com/xray-protect/xray-protect/transport/internet/stat"
+	"github.com/xray-protect/xray-protect/transport/internet/tls"
 )
 
 func TestServerVersions(t *testing.T) {

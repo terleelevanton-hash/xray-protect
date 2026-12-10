@@ -1,8 +1,8 @@
 package httpupgrade
 
 import (
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/transport/internet"
+	"github.com/xray-protect/xray-protect/common"
+	"github.com/xray-protect/xray-protect/transport/internet"
 )
 
 func (c *Config) GetNormalizedPath() string {

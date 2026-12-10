@@ -7,7 +7,7 @@
 package commander
 
 import (
-	serial "github.com/xtls/xray-core/common/serial"
+	serial "github.com/xray-protect/xray-protect/common/serial"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	reflect "reflect"

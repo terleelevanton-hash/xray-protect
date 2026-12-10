@@ -3,10 +3,10 @@ package api
 import (
 	"fmt"
 
-	handlerService "github.com/xtls/xray-core/app/proxyman/command"
-	cserial "github.com/xtls/xray-core/common/serial"
+	handlerService "github.com/xray-protect/xray-protect/app/proxyman/command"
+	cserial "github.com/xray-protect/xray-protect/common/serial"
 
-	"github.com/xtls/xray-core/main/commands/base"
+	"github.com/xray-protect/xray-protect/main/commands/base"
 )
 
 var cmdRemoveInboundUsers = &base.Command{

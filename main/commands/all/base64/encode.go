@@ -5,8 +5,8 @@ import (
 	"io"
 	"os"
 
-	xbase64 "github.com/xtls/xray-core/common/base64"
-	"github.com/xtls/xray-core/main/commands/base"
+	xbase64 "github.com/xray-protect/xray-protect/common/base64"
+	"github.com/xray-protect/xray-protect/main/commands/base"
 )
 
 var cmdEncode = &base.Command{

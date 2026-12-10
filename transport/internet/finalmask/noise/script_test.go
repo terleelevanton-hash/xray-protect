@@ -10,7 +10,7 @@ import (
 	"time"
 
 	"github.com/stretchr/testify/require"
-	xlua "github.com/xtls/xray-core/common/lua"
+	xlua "github.com/xray-protect/xray-protect/common/lua"
 	lua "github.com/yuin/gopher-lua"
 )
 

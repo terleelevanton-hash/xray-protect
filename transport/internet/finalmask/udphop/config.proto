@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package xray.transport.internet.finalmask.udphop;
 option csharp_namespace = "Xray.Transport.Internet.Finalmask.Udphop";
-option go_package = "github.com/xtls/xray-core/transport/internet/finalmask/udphop";
+option go_package = "github.com/xray-protect/xray-protect/transport/internet/finalmask/udphop";
 option java_package = "com.xray.transport.internet.finalmask.udphop";
 option java_multiple_files = true;
 

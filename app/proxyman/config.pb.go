@@ -7,10 +7,10 @@
 package proxyman
 
 import (
-	geodata "github.com/xtls/xray-core/common/geodata"
-	net "github.com/xtls/xray-core/common/net"
-	serial "github.com/xtls/xray-core/common/serial"
-	internet "github.com/xtls/xray-core/transport/internet"
+	geodata "github.com/xray-protect/xray-protect/common/geodata"
+	net "github.com/xray-protect/xray-protect/common/net"
+	serial "github.com/xray-protect/xray-protect/common/serial"
+	internet "github.com/xray-protect/xray-protect/transport/internet"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	reflect "reflect"

@@ -15,8 +15,8 @@ import (
 	"golang.org/x/sys/unix"
 
 	"github.com/vishvananda/netlink"
-	"github.com/xtls/xray-core/common/errors"
-	xnet "github.com/xtls/xray-core/common/net"
+	"github.com/xray-protect/xray-protect/common/errors"
+	xnet "github.com/xray-protect/xray-protect/common/net"
 	"golang.zx2c4.com/wireguard/tun"
 )
 

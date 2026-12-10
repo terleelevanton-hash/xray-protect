@@ -5,7 +5,7 @@ package tls
 import (
 	"crypto/x509"
 
-	"github.com/xtls/xray-core/common/errors"
+	"github.com/xray-protect/xray-protect/common/errors"
 )
 
 func (c *Config) getCertPool() (*x509.CertPool, error) {

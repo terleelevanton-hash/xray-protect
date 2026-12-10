@@ -5,8 +5,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	xlua "github.com/xtls/xray-core/common/lua"
-	"github.com/xtls/xray-core/main/commands/base"
+	xlua "github.com/xray-protect/xray-protect/common/lua"
+	"github.com/xray-protect/xray-protect/main/commands/base"
 )
 
 var cmdSign = &base.Command{

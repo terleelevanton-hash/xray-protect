@@ -20,8 +20,8 @@ import (
 	"golang.org/x/net/route"
 	"golang.org/x/sys/unix"
 
-	"github.com/xtls/xray-core/common/buf"
-	xerrors "github.com/xtls/xray-core/common/errors"
+	"github.com/xray-protect/xray-protect/common/buf"
+	xerrors "github.com/xray-protect/xray-protect/common/errors"
 )
 
 const (
@@ -934,7 +934,7 @@ func checkEscapeFib() error {
 		return xerrors.New("failed to read net.my_fibnum").Base(err)
 	}
 	if current == escapeFib {
-		return errors.New("xray runs inside routing table 1, which is reserved as the escape table; start it in another FIB")
+		return errors.New("xray-protect runs inside routing table 1, which is reserved as the escape table; start it in another FIB")
 	}
 	return nil
 }
