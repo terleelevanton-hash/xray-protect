@@ -4,7 +4,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/xtls/xray-core/app/router"
+	"github.com/xray-protect/xray-protect/app/router"
 )
 
 func TestWeight(t *testing.T) {

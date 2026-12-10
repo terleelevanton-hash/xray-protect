@@ -5,9 +5,9 @@ import (
 	"testing"
 	"time"
 
-	. "github.com/xtls/xray-core/app/dns"
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/features/dns"
+	. "github.com/xray-protect/xray-protect/app/dns"
+	"github.com/xray-protect/xray-protect/common"
+	"github.com/xray-protect/xray-protect/features/dns"
 )
 
 func TestLocalNameServer(t *testing.T) {

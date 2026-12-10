@@ -5,14 +5,14 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/common/buf"
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/common/session"
-	"github.com/xtls/xray-core/common/task"
-	"github.com/xtls/xray-core/proxy/vless/multiplex"
-	"github.com/xtls/xray-core/transport"
-	"github.com/xtls/xray-core/transport/pipe"
+	"github.com/xray-protect/xray-protect/common"
+	"github.com/xray-protect/xray-protect/common/buf"
+	"github.com/xray-protect/xray-protect/common/net"
+	"github.com/xray-protect/xray-protect/common/session"
+	"github.com/xray-protect/xray-protect/common/task"
+	"github.com/xray-protect/xray-protect/proxy/vless/multiplex"
+	"github.com/xray-protect/xray-protect/transport"
+	"github.com/xray-protect/xray-protect/transport/pipe"
 )
 
 func newLinkPair() (*transport.Link, *transport.Link) {

@@ -15,9 +15,9 @@ import (
 	"time"
 	"unsafe"
 
-	"github.com/xtls/xray-core/common/buf"
-	xerrors "github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/platform"
+	"github.com/xray-protect/xray-protect/common/buf"
+	xerrors "github.com/xray-protect/xray-protect/common/errors"
+	"github.com/xray-protect/xray-protect/common/platform"
 	"golang.org/x/net/route"
 	"golang.org/x/sys/unix"
 )

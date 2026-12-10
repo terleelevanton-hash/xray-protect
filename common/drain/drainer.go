@@ -3,8 +3,8 @@ package drain
 import (
 	"io"
 
-	"github.com/xtls/xray-core/common/dice"
-	"github.com/xtls/xray-core/common/errors"
+	"github.com/xray-protect/xray-protect/common/dice"
+	"github.com/xray-protect/xray-protect/common/errors"
 )
 
 type BehaviorSeedLimitedDrainer struct {

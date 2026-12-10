@@ -11,8 +11,8 @@ import (
 	"sync"
 
 	"github.com/vishvananda/netlink"
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/platform"
+	"github.com/xray-protect/xray-protect/common/errors"
+	"github.com/xray-protect/xray-protect/common/platform"
 	"golang.org/x/sys/unix"
 )
 

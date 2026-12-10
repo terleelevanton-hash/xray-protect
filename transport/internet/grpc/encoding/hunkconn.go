@@ -4,11 +4,11 @@ import (
 	"context"
 	"io"
 
-	"github.com/xtls/xray-core/common/buf"
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/common/net/cnc"
-	"github.com/xtls/xray-core/common/signal/done"
+	"github.com/xray-protect/xray-protect/common/buf"
+	"github.com/xray-protect/xray-protect/common/errors"
+	"github.com/xray-protect/xray-protect/common/net"
+	"github.com/xray-protect/xray-protect/common/net/cnc"
+	"github.com/xray-protect/xray-protect/common/signal/done"
 )
 
 type HunkConn interface {

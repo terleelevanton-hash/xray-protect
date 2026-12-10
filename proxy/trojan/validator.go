@@ -4,9 +4,9 @@ import (
 	"context"
 	"strings"
 
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/protocol"
-	"github.com/xtls/xray-core/common/utils"
+	"github.com/xray-protect/xray-protect/common/errors"
+	"github.com/xray-protect/xray-protect/common/protocol"
+	"github.com/xray-protect/xray-protect/common/utils"
 )
 
 // Validator stores valid trojan users.

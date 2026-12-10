@@ -11,16 +11,16 @@ import (
 	"sync"
 	"time"
 
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/common/antireplay"
-	"github.com/xtls/xray-core/common/buf"
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/common/protocol"
-	"github.com/xtls/xray-core/common/signal"
-	"github.com/xtls/xray-core/common/task"
-	"github.com/xtls/xray-core/features/policy"
-	"github.com/xtls/xray-core/transport"
+	"github.com/xray-protect/xray-protect/common"
+	"github.com/xray-protect/xray-protect/common/antireplay"
+	"github.com/xray-protect/xray-protect/common/buf"
+	"github.com/xray-protect/xray-protect/common/errors"
+	"github.com/xray-protect/xray-protect/common/net"
+	"github.com/xray-protect/xray-protect/common/protocol"
+	"github.com/xray-protect/xray-protect/common/signal"
+	"github.com/xray-protect/xray-protect/common/task"
+	"github.com/xray-protect/xray-protect/features/policy"
+	"github.com/xray-protect/xray-protect/transport"
 )
 
 var addrParser = protocol.NewAddressParser(

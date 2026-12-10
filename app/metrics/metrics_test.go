@@ -8,14 +8,14 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/xtls/xray-core/app/dispatcher"
-	"github.com/xtls/xray-core/app/proxyman"
-	_ "github.com/xtls/xray-core/app/proxyman/inbound"
-	_ "github.com/xtls/xray-core/app/proxyman/outbound"
-	appstats "github.com/xtls/xray-core/app/stats"
-	"github.com/xtls/xray-core/common/serial"
-	"github.com/xtls/xray-core/core"
-	feature_outbound "github.com/xtls/xray-core/features/outbound"
+	"github.com/xray-protect/xray-protect/app/dispatcher"
+	"github.com/xray-protect/xray-protect/app/proxyman"
+	_ "github.com/xray-protect/xray-protect/app/proxyman/inbound"
+	_ "github.com/xray-protect/xray-protect/app/proxyman/outbound"
+	appstats "github.com/xray-protect/xray-protect/app/stats"
+	"github.com/xray-protect/xray-protect/common/serial"
+	"github.com/xray-protect/xray-protect/core"
+	feature_outbound "github.com/xray-protect/xray-protect/features/outbound"
 )
 
 func TestMetricsCanRestartInSameProcess(t *testing.T) {

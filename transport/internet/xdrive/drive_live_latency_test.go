@@ -12,7 +12,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/xtls/xray-core/transport/internet"
+	"github.com/xray-protect/xray-protect/transport/internet"
 )
 
 func livePercentileReport(t *testing.T, label string, samples []time.Duration) {

@@ -7,13 +7,13 @@ import (
 	"os"
 	"os/exec"
 
-	"github.com/xtls/xray-core/common/uuid"
+	"github.com/xray-protect/xray-protect/common/uuid"
 )
 
 func buildXray() error {
 	genTestBinaryPath()
 
-	cmd := exec.Command("go", "test", "-tags", "coverage coveragemain", "-coverpkg", "github.com/xtls/xray-core/...", "-c", "-o", testBinaryPath, GetSourcePath())
+	cmd := exec.Command("go", "test", "-tags", "coverage coveragemain", "-coverpkg", "github.com/xray-protect/xray-protect/...", "-c", "-o", testBinaryPath, GetSourcePath())
 	return cmd.Run()
 }
 

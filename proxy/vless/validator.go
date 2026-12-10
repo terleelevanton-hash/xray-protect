@@ -4,10 +4,10 @@ import (
 	"context"
 	"strings"
 
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/protocol"
-	"github.com/xtls/xray-core/common/utils"
-	"github.com/xtls/xray-core/common/uuid"
+	"github.com/xray-protect/xray-protect/common/errors"
+	"github.com/xray-protect/xray-protect/common/protocol"
+	"github.com/xray-protect/xray-protect/common/utils"
+	"github.com/xray-protect/xray-protect/common/uuid"
 )
 
 type Validator interface {

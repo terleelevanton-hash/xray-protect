@@ -3,8 +3,8 @@ package all
 import (
 	"fmt"
 
-	"github.com/xtls/xray-core/common/uuid"
-	"github.com/xtls/xray-core/main/commands/base"
+	"github.com/xray-protect/xray-protect/common/uuid"
+	"github.com/xray-protect/xray-protect/main/commands/base"
 )
 
 var cmdUUID = &base.Command{

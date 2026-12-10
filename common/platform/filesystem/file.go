@@ -7,8 +7,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/xtls/xray-core/common/buf"
-	"github.com/xtls/xray-core/common/platform"
+	"github.com/xray-protect/xray-protect/common/buf"
+	"github.com/xray-protect/xray-protect/common/platform"
 )
 
 type FileReaderFunc func(path string) (io.ReadCloser, error)

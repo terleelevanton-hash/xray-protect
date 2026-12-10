@@ -6,8 +6,8 @@ import (
 	"crypto/sha256"
 	"net"
 
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/common/crypto"
+	"github.com/xray-protect/xray-protect/common"
+	"github.com/xray-protect/xray-protect/common/crypto"
 )
 
 type aes128gcmConn struct {

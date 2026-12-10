@@ -3,8 +3,8 @@ package conf_test
 import (
 	"testing"
 
-	"github.com/xtls/xray-core/common"
-	. "github.com/xtls/xray-core/infra/conf"
+	"github.com/xray-protect/xray-protect/common"
+	. "github.com/xray-protect/xray-protect/infra/conf"
 )
 
 func TestBufferSize(t *testing.T) {

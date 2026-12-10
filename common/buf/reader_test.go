@@ -6,9 +6,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/xtls/xray-core/common"
-	. "github.com/xtls/xray-core/common/buf"
-	"github.com/xtls/xray-core/transport/pipe"
+	"github.com/xray-protect/xray-protect/common"
+	. "github.com/xray-protect/xray-protect/common/buf"
+	"github.com/xray-protect/xray-protect/transport/pipe"
 )
 
 func TestBytesReaderWriteTo(t *testing.T) {

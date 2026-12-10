@@ -5,12 +5,12 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/xtls/xray-core/common/log"
-	. "github.com/xtls/xray-core/infra/conf"
-	"github.com/xtls/xray-core/transport/internet"
-	finalmaskcustom "github.com/xtls/xray-core/transport/internet/finalmask/header/custom"
-	"github.com/xtls/xray-core/transport/internet/splithttp"
-	"github.com/xtls/xray-core/transport/internet/xdrive"
+	"github.com/xray-protect/xray-protect/common/log"
+	. "github.com/xray-protect/xray-protect/infra/conf"
+	"github.com/xray-protect/xray-protect/transport/internet"
+	finalmaskcustom "github.com/xray-protect/xray-protect/transport/internet/finalmask/header/custom"
+	"github.com/xray-protect/xray-protect/transport/internet/splithttp"
+	"github.com/xray-protect/xray-protect/transport/internet/xdrive"
 	"google.golang.org/protobuf/proto"
 )
 

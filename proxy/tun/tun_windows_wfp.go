@@ -11,7 +11,7 @@ import (
 	"strings"
 	"unsafe"
 
-	"github.com/xtls/xray-core/common/errors"
+	"github.com/xray-protect/xray-protect/common/errors"
 	"golang.org/x/sys/windows"
 	"golang.zx2c4.com/wireguard/windows/tunnel/winipcfg"
 )
@@ -395,7 +395,7 @@ func openWFPEngine() (windows.Handle, error) {
 	// txnWaitTimeoutInMSec stays 0 for BFE's default, so that a transaction
 	// held by another program cannot hang the start forever.
 	session := fwpmSession0{
-		displayData: fwpmDisplayData0{name: utf16Ptr("Xray TUN")},
+		displayData: fwpmDisplayData0{name: utf16Ptr("Xray-protect TUN")},
 		flags:       fwpmSessionFlagDynamic,
 	}
 	var engine windows.Handle
@@ -427,7 +427,7 @@ func addLeakFilters(engine windows.Handle, tun winipcfg.LUID, block leakFilters)
 	defer func() { procFwpmFreeMemory0.Call(uintptr(unsafe.Pointer(&appID))) }()
 
 	sublayer := fwpmSublayer0{
-		displayData: fwpmDisplayData0{name: utf16Ptr("Xray TUN")},
+		displayData: fwpmDisplayData0{name: utf16Ptr("Xray-protect TUN")},
 		weight:      0xffff,
 	}
 	if sublayer.subLayerKey, err = windows.GenerateGUID(); err != nil {
@@ -437,7 +437,7 @@ func addLeakFilters(engine windows.Handle, tun winipcfg.LUID, block leakFilters)
 		return errors.New("FwpmSubLayerAdd0 failed").Base(err)
 	}
 	add := func(layer *windows.GUID, name string, flags, action uint32, weight uint8, conditions ...fwpmFilterCondition0) error {
-		return addFilter(engine, &sublayer.subLayerKey, layer, "Xray TUN: "+name, flags, action, weight, conditions...)
+		return addFilter(engine, &sublayer.subLayerKey, layer, "Xray-protect TUN: "+name, flags, action, weight, conditions...)
 	}
 
 	var pinner runtime.Pinner

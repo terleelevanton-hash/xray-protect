@@ -9,9 +9,9 @@ import (
 	"time"
 
 	"github.com/pires/go-proxyproto"
-	"github.com/xtls/xray-core/common/geodata"
-	xnet "github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/transport/internet/finalmask"
+	"github.com/xray-protect/xray-protect/common/geodata"
+	xnet "github.com/xray-protect/xray-protect/common/net"
+	"github.com/xray-protect/xray-protect/transport/internet/finalmask"
 )
 
 func TestTCPFilterBeforeOtherMasks(t *testing.T) {

@@ -6,14 +6,14 @@ import (
 	"strings"
 	"time"
 
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/geodata"
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/common/session"
-	"github.com/xtls/xray-core/common/utils"
-	"github.com/xtls/xray-core/core"
-	"github.com/xtls/xray-core/features/dns"
-	"github.com/xtls/xray-core/features/routing"
+	"github.com/xray-protect/xray-protect/common/errors"
+	"github.com/xray-protect/xray-protect/common/geodata"
+	"github.com/xray-protect/xray-protect/common/net"
+	"github.com/xray-protect/xray-protect/common/session"
+	"github.com/xray-protect/xray-protect/common/utils"
+	"github.com/xray-protect/xray-protect/core"
+	"github.com/xray-protect/xray-protect/features/dns"
+	"github.com/xray-protect/xray-protect/features/routing"
 )
 
 // Server is the interface for Name Server.

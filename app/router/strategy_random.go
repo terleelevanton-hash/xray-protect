@@ -3,11 +3,11 @@ package router
 import (
 	"context"
 
-	"github.com/xtls/xray-core/app/observatory"
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/common/dice"
-	"github.com/xtls/xray-core/core"
-	"github.com/xtls/xray-core/features/extension"
+	"github.com/xray-protect/xray-protect/app/observatory"
+	"github.com/xray-protect/xray-protect/common"
+	"github.com/xray-protect/xray-protect/common/dice"
+	"github.com/xray-protect/xray-protect/core"
+	"github.com/xray-protect/xray-protect/features/extension"
 )
 
 // RandomStrategy represents a random balancing strategy

@@ -3,9 +3,9 @@ package multiplex
 import (
 	"context"
 
-	"github.com/xtls/xray-core/common/buf"
-	"github.com/xtls/xray-core/common/signal"
-	"github.com/xtls/xray-core/transport"
+	"github.com/xray-protect/xray-protect/common/buf"
+	"github.com/xray-protect/xray-protect/common/signal"
+	"github.com/xray-protect/xray-protect/transport"
 )
 
 type responseReader struct {

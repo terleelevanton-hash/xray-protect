@@ -7,8 +7,8 @@
 package outbound
 
 import (
-	protocol "github.com/xtls/xray-core/common/protocol"
-	vless "github.com/xtls/xray-core/proxy/vless"
+	protocol "github.com/xray-protect/xray-protect/common/protocol"
+	vless "github.com/xray-protect/xray-protect/proxy/vless"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	reflect "reflect"

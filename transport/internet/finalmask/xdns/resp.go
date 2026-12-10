@@ -5,7 +5,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/xtls/xray-core/common"
+	"github.com/xray-protect/xray-protect/common"
 	"golang.org/x/net/dns/dnsmessage"
 )
 

@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/xtls/xray-core/main/commands/base"
+	"github.com/xray-protect/xray-protect/main/commands/base"
 )
 
 var cmdVLESSEnc = &base.Command{

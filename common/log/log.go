@@ -1,9 +1,9 @@
-package log // import "github.com/xtls/xray-core/common/log"
+package log // import "github.com/xray-protect/xray-protect/common/log"
 
 import (
 	"sync/atomic"
 
-	"github.com/xtls/xray-core/common/serial"
+	"github.com/xray-protect/xray-protect/common/serial"
 )
 
 // Message is the interface for all log messages.

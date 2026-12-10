@@ -13,17 +13,17 @@ import (
 
 	"github.com/apernet/quic-go"
 	"github.com/apernet/quic-go/http3"
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/common/net/cnc"
-	"github.com/xtls/xray-core/core"
-	"github.com/xtls/xray-core/transport/internet"
-	"github.com/xtls/xray-core/transport/internet/finalmask"
-	"github.com/xtls/xray-core/transport/internet/hysteria/congestion"
-	"github.com/xtls/xray-core/transport/internet/hysteria/congestion/bbr"
-	"github.com/xtls/xray-core/transport/internet/stat"
-	"github.com/xtls/xray-core/transport/internet/tls"
+	"github.com/xray-protect/xray-protect/common"
+	"github.com/xray-protect/xray-protect/common/errors"
+	"github.com/xray-protect/xray-protect/common/net"
+	"github.com/xray-protect/xray-protect/common/net/cnc"
+	"github.com/xray-protect/xray-protect/core"
+	"github.com/xray-protect/xray-protect/transport/internet"
+	"github.com/xray-protect/xray-protect/transport/internet/finalmask"
+	"github.com/xray-protect/xray-protect/transport/internet/hysteria/congestion"
+	"github.com/xray-protect/xray-protect/transport/internet/hysteria/congestion/bbr"
+	"github.com/xray-protect/xray-protect/transport/internet/stat"
+	"github.com/xray-protect/xray-protect/transport/internet/tls"
 )
 
 type client struct {

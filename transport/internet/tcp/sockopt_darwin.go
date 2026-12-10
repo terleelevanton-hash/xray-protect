@@ -3,10 +3,10 @@
 package tcp
 
 import (
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/transport/internet"
-	"github.com/xtls/xray-core/transport/internet/stat"
+	"github.com/xray-protect/xray-protect/common/errors"
+	"github.com/xray-protect/xray-protect/common/net"
+	"github.com/xray-protect/xray-protect/transport/internet"
+	"github.com/xray-protect/xray-protect/transport/internet/stat"
 )
 
 // GetOriginalDestination from tcp conn

@@ -20,15 +20,15 @@ import (
 
 	"github.com/apernet/quic-go"
 	"github.com/apernet/quic-go/http3"
-	xnet "github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/common/net/cnc"
-	"github.com/xtls/xray-core/common/protocol/tls/cert"
-	"github.com/xtls/xray-core/common/utils"
-	"github.com/xtls/xray-core/transport/internet"
-	"github.com/xtls/xray-core/transport/internet/finalmask"
-	"github.com/xtls/xray-core/transport/internet/finalmask/noise"
-	"github.com/xtls/xray-core/transport/internet/splithttp"
-	"github.com/xtls/xray-core/transport/internet/tls"
+	xnet "github.com/xray-protect/xray-protect/common/net"
+	"github.com/xray-protect/xray-protect/common/net/cnc"
+	"github.com/xray-protect/xray-protect/common/protocol/tls/cert"
+	"github.com/xray-protect/xray-protect/common/utils"
+	"github.com/xray-protect/xray-protect/transport/internet"
+	"github.com/xray-protect/xray-protect/transport/internet/finalmask"
+	"github.com/xray-protect/xray-protect/transport/internet/finalmask/noise"
+	"github.com/xray-protect/xray-protect/transport/internet/splithttp"
+	"github.com/xray-protect/xray-protect/transport/internet/tls"
 )
 
 func recordingTLSListener(t *testing.T, sni *string, mu *sync.Mutex) net.Listener {

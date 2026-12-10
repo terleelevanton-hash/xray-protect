@@ -7,11 +7,11 @@
 package freedom
 
 import (
-	geodata "github.com/xtls/xray-core/common/geodata"
-	log "github.com/xtls/xray-core/common/log"
-	net "github.com/xtls/xray-core/common/net"
-	protocol "github.com/xtls/xray-core/common/protocol"
-	internet "github.com/xtls/xray-core/transport/internet"
+	geodata "github.com/xray-protect/xray-protect/common/geodata"
+	log "github.com/xray-protect/xray-protect/common/log"
+	net "github.com/xray-protect/xray-protect/common/net"
+	protocol "github.com/xray-protect/xray-protect/common/protocol"
+	internet "github.com/xray-protect/xray-protect/transport/internet"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	reflect "reflect"

@@ -6,7 +6,7 @@ import (
 	"encoding/base64"
 	"fmt"
 
-	"github.com/xtls/xray-core/main/commands/base"
+	"github.com/xray-protect/xray-protect/main/commands/base"
 )
 
 var cmdEd25519 = &base.Command{

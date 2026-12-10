@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/xtls/xray-core/transport/internet/finalmask/xmc"
+	"github.com/xray-protect/xray-protect/transport/internet/finalmask/xmc"
 )
 
 func TestXMCBuildProfile(t *testing.T) {

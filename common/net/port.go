@@ -4,7 +4,7 @@ import (
 	"encoding/binary"
 	"strconv"
 
-	"github.com/xtls/xray-core/common/errors"
+	"github.com/xray-protect/xray-protect/common/errors"
 )
 
 // Port represents a network port in TCP and UDP protocol.

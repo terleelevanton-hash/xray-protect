@@ -5,8 +5,8 @@ import (
 	"math"
 	"strings"
 
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/transport/internet"
+	"github.com/xray-protect/xray-protect/common/errors"
+	"github.com/xray-protect/xray-protect/transport/internet"
 )
 
 type CustomSockoptConfig struct {

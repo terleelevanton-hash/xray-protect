@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/xtls/xray-core/transport/internet/stat"
+	"github.com/xray-protect/xray-protect/transport/internet/stat"
 )
 
 func announceEntry(name string) string {

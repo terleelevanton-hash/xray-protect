@@ -4,8 +4,8 @@ import (
 	"encoding/binary"
 	"net"
 
-	"github.com/xtls/xray-core/common/crypto"
-	"github.com/xtls/xray-core/common/errors"
+	"github.com/xray-protect/xray-protect/common/crypto"
+	"github.com/xray-protect/xray-protect/common/errors"
 )
 
 type evalValue struct {

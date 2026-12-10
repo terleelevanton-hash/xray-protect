@@ -4,7 +4,7 @@ import (
 	"errors"
 	"net"
 
-	"github.com/xtls/xray-core/transport/internet/finalmask"
+	"github.com/xray-protect/xray-protect/transport/internet/finalmask"
 )
 
 type Resolver interface {

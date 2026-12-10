@@ -6,9 +6,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/core"
-	feature_stats "github.com/xtls/xray-core/features/stats"
+	"github.com/xray-protect/xray-protect/common"
+	"github.com/xray-protect/xray-protect/core"
+	feature_stats "github.com/xray-protect/xray-protect/features/stats"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"

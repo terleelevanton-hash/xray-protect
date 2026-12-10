@@ -7,8 +7,8 @@
 package dns
 
 import (
-	geodata "github.com/xtls/xray-core/common/geodata"
-	net "github.com/xtls/xray-core/common/net"
+	geodata "github.com/xray-protect/xray-protect/common/geodata"
+	net "github.com/xray-protect/xray-protect/common/net"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	reflect "reflect"

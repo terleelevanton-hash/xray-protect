@@ -8,17 +8,17 @@ import (
 	"testing"
 	"time"
 
-	"github.com/xtls/xray-core/app/policy"
-	"github.com/xtls/xray-core/app/proxyman"
-	. "github.com/xtls/xray-core/app/proxyman/outbound"
-	"github.com/xtls/xray-core/app/stats"
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/common/serial"
-	"github.com/xtls/xray-core/common/session"
-	core "github.com/xtls/xray-core/core"
-	"github.com/xtls/xray-core/features/outbound"
-	"github.com/xtls/xray-core/proxy/freedom"
-	"github.com/xtls/xray-core/transport/internet/stat"
+	"github.com/xray-protect/xray-protect/app/policy"
+	"github.com/xray-protect/xray-protect/app/proxyman"
+	. "github.com/xray-protect/xray-protect/app/proxyman/outbound"
+	"github.com/xray-protect/xray-protect/app/stats"
+	"github.com/xray-protect/xray-protect/common/net"
+	"github.com/xray-protect/xray-protect/common/serial"
+	"github.com/xray-protect/xray-protect/common/session"
+	core "github.com/xray-protect/xray-protect/core"
+	"github.com/xray-protect/xray-protect/features/outbound"
+	"github.com/xray-protect/xray-protect/proxy/freedom"
+	"github.com/xray-protect/xray-protect/transport/internet/stat"
 )
 
 func TestInterfaces(t *testing.T) {

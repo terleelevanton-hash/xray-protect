@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/xtls/xray-core/transport/internet/hysteria/congestion/common"
+	"github.com/xray-protect/xray-protect/transport/internet/hysteria/congestion/common"
 
 	"github.com/apernet/quic-go/congestion"
 	"github.com/apernet/quic-go/monotime"

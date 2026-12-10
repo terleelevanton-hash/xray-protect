@@ -12,7 +12,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/xtls/xray-core/common"
+	"github.com/xray-protect/xray-protect/common"
 )
 
 type table struct {

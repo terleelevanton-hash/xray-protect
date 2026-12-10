@@ -6,8 +6,8 @@ import (
 	"slices"
 	"testing"
 
-	. "github.com/xtls/xray-core/infra/conf"
-	"github.com/xtls/xray-core/proxy/tun"
+	. "github.com/xray-protect/xray-protect/infra/conf"
+	"github.com/xray-protect/xray-protect/proxy/tun"
 )
 
 func TestTunConfigAutoSystem(t *testing.T) {

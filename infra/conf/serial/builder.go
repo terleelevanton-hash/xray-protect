@@ -4,12 +4,12 @@ import (
 	"context"
 	"io"
 
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/platform"
-	creflect "github.com/xtls/xray-core/common/reflect"
-	"github.com/xtls/xray-core/core"
-	"github.com/xtls/xray-core/infra/conf"
-	"github.com/xtls/xray-core/main/confloader"
+	"github.com/xray-protect/xray-protect/common/errors"
+	"github.com/xray-protect/xray-protect/common/platform"
+	creflect "github.com/xray-protect/xray-protect/common/reflect"
+	"github.com/xray-protect/xray-protect/core"
+	"github.com/xray-protect/xray-protect/infra/conf"
+	"github.com/xray-protect/xray-protect/main/confloader"
 )
 
 // UseStrictJSON, when true, makes JSON config decoders skip the custom

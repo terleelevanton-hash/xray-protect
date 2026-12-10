@@ -6,10 +6,10 @@ import (
 	"testing"
 
 	"github.com/google/go-cmp/cmp"
-	"github.com/xtls/xray-core/app/dns"
-	"github.com/xtls/xray-core/common/geodata"
-	"github.com/xtls/xray-core/common/net"
-	. "github.com/xtls/xray-core/infra/conf"
+	"github.com/xray-protect/xray-protect/app/dns"
+	"github.com/xray-protect/xray-protect/common/geodata"
+	"github.com/xray-protect/xray-protect/common/net"
+	. "github.com/xray-protect/xray-protect/infra/conf"
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/testing/protocmp"
 )

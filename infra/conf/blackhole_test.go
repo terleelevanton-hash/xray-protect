@@ -3,9 +3,9 @@ package conf_test
 import (
 	"testing"
 
-	"github.com/xtls/xray-core/common/log"
-	. "github.com/xtls/xray-core/infra/conf"
-	"github.com/xtls/xray-core/proxy/freedom"
+	"github.com/xray-protect/xray-protect/common/log"
+	. "github.com/xray-protect/xray-protect/infra/conf"
+	"github.com/xray-protect/xray-protect/proxy/freedom"
 )
 
 func TestHTTPResponseJSON(t *testing.T) {

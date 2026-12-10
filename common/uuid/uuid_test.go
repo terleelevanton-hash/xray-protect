@@ -4,8 +4,8 @@ import (
 	"testing"
 
 	"github.com/google/go-cmp/cmp"
-	"github.com/xtls/xray-core/common"
-	. "github.com/xtls/xray-core/common/uuid"
+	"github.com/xray-protect/xray-protect/common"
+	. "github.com/xray-protect/xray-protect/common/uuid"
 )
 
 func TestParseBytes(t *testing.T) {

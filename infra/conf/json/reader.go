@@ -3,7 +3,7 @@ package json
 import (
 	"io"
 
-	"github.com/xtls/xray-core/common/buf"
+	"github.com/xray-protect/xray-protect/common/buf"
 )
 
 // State is the internal state of parser.

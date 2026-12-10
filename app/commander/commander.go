@@ -6,12 +6,12 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/signal/done"
-	core "github.com/xtls/xray-core/core"
-	"github.com/xtls/xray-core/features/outbound"
-	"github.com/xtls/xray-core/transport/internet"
+	"github.com/xray-protect/xray-protect/common"
+	"github.com/xray-protect/xray-protect/common/errors"
+	"github.com/xray-protect/xray-protect/common/signal/done"
+	core "github.com/xray-protect/xray-protect/core"
+	"github.com/xray-protect/xray-protect/features/outbound"
+	"github.com/xray-protect/xray-protect/transport/internet"
 	"google.golang.org/grpc"
 )
 

@@ -7,7 +7,7 @@ import (
 	"encoding/base64"
 	"sync"
 
-	"github.com/xtls/xray-core/common/errors"
+	"github.com/xray-protect/xray-protect/common/errors"
 )
 
 var privilegedKey struct {

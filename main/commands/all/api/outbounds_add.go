@@ -3,10 +3,10 @@ package api
 import (
 	"fmt"
 
-	handlerService "github.com/xtls/xray-core/app/proxyman/command"
-	"github.com/xtls/xray-core/infra/conf"
-	"github.com/xtls/xray-core/infra/conf/serial"
-	"github.com/xtls/xray-core/main/commands/base"
+	handlerService "github.com/xray-protect/xray-protect/app/proxyman/command"
+	"github.com/xray-protect/xray-protect/infra/conf"
+	"github.com/xray-protect/xray-protect/infra/conf/serial"
+	"github.com/xray-protect/xray-protect/main/commands/base"
 )
 
 var cmdAddOutbounds = &base.Command{

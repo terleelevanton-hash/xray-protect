@@ -6,8 +6,8 @@ import (
 	"testing"
 
 	"github.com/apernet/quic-go"
-	"github.com/xtls/xray-core/common/buf"
-	xnet "github.com/xtls/xray-core/common/net"
+	"github.com/xray-protect/xray-protect/common/buf"
+	xnet "github.com/xray-protect/xray-protect/common/net"
 )
 
 // datagramReader returns one datagram per Read, like a QUIC datagram stream.

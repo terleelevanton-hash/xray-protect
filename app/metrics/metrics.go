@@ -10,15 +10,15 @@ import (
 	"net/http/pprof"
 	"strings"
 
-	"github.com/xtls/xray-core/app/observatory"
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/common/errors"
-	xnet "github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/common/signal/done"
-	"github.com/xtls/xray-core/core"
-	"github.com/xtls/xray-core/features/extension"
-	"github.com/xtls/xray-core/features/outbound"
-	feature_stats "github.com/xtls/xray-core/features/stats"
+	"github.com/xray-protect/xray-protect/app/observatory"
+	"github.com/xray-protect/xray-protect/common"
+	"github.com/xray-protect/xray-protect/common/errors"
+	xnet "github.com/xray-protect/xray-protect/common/net"
+	"github.com/xray-protect/xray-protect/common/signal/done"
+	"github.com/xray-protect/xray-protect/core"
+	"github.com/xray-protect/xray-protect/features/extension"
+	"github.com/xray-protect/xray-protect/features/outbound"
+	feature_stats "github.com/xray-protect/xray-protect/features/stats"
 )
 
 type MetricsHandler struct {

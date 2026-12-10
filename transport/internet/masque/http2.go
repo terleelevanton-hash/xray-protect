@@ -16,7 +16,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/xtls/xray-core/common/errors"
+	"github.com/xray-protect/xray-protect/common/errors"
 	"golang.org/x/net/http2"
 	"golang.org/x/net/http2/hpack"
 )

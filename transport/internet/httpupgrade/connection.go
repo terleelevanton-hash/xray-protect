@@ -3,7 +3,7 @@ package httpupgrade
 import (
 	"net"
 
-	"github.com/xtls/xray-core/transport/internet/stat"
+	"github.com/xray-protect/xray-protect/transport/internet/stat"
 )
 
 type connection struct {

@@ -1,8 +1,8 @@
 package geodata
 
 import (
-	xlua "github.com/xtls/xray-core/common/lua"
-	"github.com/xtls/xray-core/common/net"
+	xlua "github.com/xray-protect/xray-protect/common/lua"
+	"github.com/xray-protect/xray-protect/common/net"
 	lua "github.com/yuin/gopher-lua"
 )
 

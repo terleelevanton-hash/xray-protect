@@ -6,11 +6,11 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/xtls/xray-core/common/protocol"
-	. "github.com/xtls/xray-core/common/reflect"
-	cserial "github.com/xtls/xray-core/common/serial"
-	iserial "github.com/xtls/xray-core/infra/conf/serial"
-	"github.com/xtls/xray-core/proxy/shadowsocks"
+	"github.com/xray-protect/xray-protect/common/protocol"
+	. "github.com/xray-protect/xray-protect/common/reflect"
+	cserial "github.com/xray-protect/xray-protect/common/serial"
+	iserial "github.com/xray-protect/xray-protect/infra/conf/serial"
+	"github.com/xray-protect/xray-protect/proxy/shadowsocks"
 )
 
 func TestMashalAccount(t *testing.T) {

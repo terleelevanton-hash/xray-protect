@@ -4,15 +4,15 @@ import (
 	"context"
 	"testing"
 
-	"github.com/xtls/xray-core/app/dispatcher"
-	"github.com/xtls/xray-core/app/log"
-	. "github.com/xtls/xray-core/app/log/command"
-	"github.com/xtls/xray-core/app/proxyman"
-	_ "github.com/xtls/xray-core/app/proxyman/inbound"
-	_ "github.com/xtls/xray-core/app/proxyman/outbound"
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/common/serial"
-	"github.com/xtls/xray-core/core"
+	"github.com/xray-protect/xray-protect/app/dispatcher"
+	"github.com/xray-protect/xray-protect/app/log"
+	. "github.com/xray-protect/xray-protect/app/log/command"
+	"github.com/xray-protect/xray-protect/app/proxyman"
+	_ "github.com/xray-protect/xray-protect/app/proxyman/inbound"
+	_ "github.com/xray-protect/xray-protect/app/proxyman/outbound"
+	"github.com/xray-protect/xray-protect/common"
+	"github.com/xray-protect/xray-protect/common/serial"
+	"github.com/xray-protect/xray-protect/core"
 )
 
 func TestLoggerRestart(t *testing.T) {

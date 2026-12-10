@@ -3,8 +3,8 @@ package conf
 import (
 	"strconv"
 
-	"github.com/xtls/xray-core/app/version"
-	"github.com/xtls/xray-core/core"
+	"github.com/xray-protect/xray-protect/app/version"
+	"github.com/xray-protect/xray-protect/core"
 )
 
 type VersionConfig struct {

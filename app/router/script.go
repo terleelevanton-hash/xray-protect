@@ -3,13 +3,13 @@ package router
 import (
 	"time"
 
-	"github.com/xtls/xray-core/app/dns"
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/geodata"
-	"github.com/xtls/xray-core/common/log"
-	xlua "github.com/xtls/xray-core/common/lua"
-	"github.com/xtls/xray-core/features/routing"
+	"github.com/xray-protect/xray-protect/app/dns"
+	"github.com/xray-protect/xray-protect/common"
+	"github.com/xray-protect/xray-protect/common/errors"
+	"github.com/xray-protect/xray-protect/common/geodata"
+	"github.com/xray-protect/xray-protect/common/log"
+	xlua "github.com/xray-protect/xray-protect/common/lua"
+	"github.com/xray-protect/xray-protect/features/routing"
 	lua "github.com/yuin/gopher-lua"
 )
 

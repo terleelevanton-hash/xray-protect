@@ -4,76 +4,76 @@ import (
 	// The following are necessary as they register handlers in their init functions.
 
 	// Mandatory features. Can't remove unless there are replacements.
-	_ "github.com/xtls/xray-core/app/dispatcher"
-	_ "github.com/xtls/xray-core/app/proxyman/inbound"
-	_ "github.com/xtls/xray-core/app/proxyman/outbound"
+	_ "github.com/xray-protect/xray-protect/app/dispatcher"
+	_ "github.com/xray-protect/xray-protect/app/proxyman/inbound"
+	_ "github.com/xray-protect/xray-protect/app/proxyman/outbound"
 
 	// Default commander and all its services. This is an optional feature.
-	_ "github.com/xtls/xray-core/app/commander"
-	_ "github.com/xtls/xray-core/app/log/command"
-	_ "github.com/xtls/xray-core/app/proxyman/command"
-	_ "github.com/xtls/xray-core/app/stats/command"
+	_ "github.com/xray-protect/xray-protect/app/commander"
+	_ "github.com/xray-protect/xray-protect/app/log/command"
+	_ "github.com/xray-protect/xray-protect/app/proxyman/command"
+	_ "github.com/xray-protect/xray-protect/app/stats/command"
 
 	// Developer preview services
-	_ "github.com/xtls/xray-core/app/observatory/command"
+	_ "github.com/xray-protect/xray-protect/app/observatory/command"
 
 	// Other optional features.
-	_ "github.com/xtls/xray-core/app/dns"
-	_ "github.com/xtls/xray-core/app/dns/fakedns"
-	_ "github.com/xtls/xray-core/app/geodata"
-	_ "github.com/xtls/xray-core/app/log"
-	_ "github.com/xtls/xray-core/app/metrics"
-	_ "github.com/xtls/xray-core/app/policy"
-	_ "github.com/xtls/xray-core/app/router"
-	_ "github.com/xtls/xray-core/app/stats"
+	_ "github.com/xray-protect/xray-protect/app/dns"
+	_ "github.com/xray-protect/xray-protect/app/dns/fakedns"
+	_ "github.com/xray-protect/xray-protect/app/geodata"
+	_ "github.com/xray-protect/xray-protect/app/log"
+	_ "github.com/xray-protect/xray-protect/app/metrics"
+	_ "github.com/xray-protect/xray-protect/app/policy"
+	_ "github.com/xray-protect/xray-protect/app/router"
+	_ "github.com/xray-protect/xray-protect/app/stats"
 
 	// Fix dependency cycle caused by core import in internet package
-	_ "github.com/xtls/xray-core/transport/internet/tagged/taggedimpl"
+	_ "github.com/xray-protect/xray-protect/transport/internet/tagged/taggedimpl"
 
 	// Developer preview features
-	_ "github.com/xtls/xray-core/app/observatory"
+	_ "github.com/xray-protect/xray-protect/app/observatory"
 
 	// Inbound and outbound proxies.
-	_ "github.com/xtls/xray-core/proxy/dns"
-	_ "github.com/xtls/xray-core/proxy/dokodemo"
-	_ "github.com/xtls/xray-core/proxy/freedom"
-	_ "github.com/xtls/xray-core/proxy/http"
-	_ "github.com/xtls/xray-core/proxy/loopback"
-	_ "github.com/xtls/xray-core/proxy/masque"
-	_ "github.com/xtls/xray-core/proxy/shadowsocks"
-	_ "github.com/xtls/xray-core/proxy/socks"
-	_ "github.com/xtls/xray-core/proxy/trojan"
-	_ "github.com/xtls/xray-core/proxy/vless/inbound"
-	_ "github.com/xtls/xray-core/proxy/vless/outbound"
-	_ "github.com/xtls/xray-core/proxy/vmess/inbound"
-	_ "github.com/xtls/xray-core/proxy/vmess/outbound"
-	_ "github.com/xtls/xray-core/proxy/wireguard"
+	_ "github.com/xray-protect/xray-protect/proxy/dns"
+	_ "github.com/xray-protect/xray-protect/proxy/dokodemo"
+	_ "github.com/xray-protect/xray-protect/proxy/freedom"
+	_ "github.com/xray-protect/xray-protect/proxy/http"
+	_ "github.com/xray-protect/xray-protect/proxy/loopback"
+	_ "github.com/xray-protect/xray-protect/proxy/masque"
+	_ "github.com/xray-protect/xray-protect/proxy/shadowsocks"
+	_ "github.com/xray-protect/xray-protect/proxy/socks"
+	_ "github.com/xray-protect/xray-protect/proxy/trojan"
+	_ "github.com/xray-protect/xray-protect/proxy/vless/inbound"
+	_ "github.com/xray-protect/xray-protect/proxy/vless/outbound"
+	_ "github.com/xray-protect/xray-protect/proxy/vmess/inbound"
+	_ "github.com/xray-protect/xray-protect/proxy/vmess/outbound"
+	_ "github.com/xray-protect/xray-protect/proxy/wireguard"
 
 	// Transports
-	_ "github.com/xtls/xray-core/transport/internet/grpc"
-	_ "github.com/xtls/xray-core/transport/internet/httpupgrade"
-	_ "github.com/xtls/xray-core/transport/internet/kcp"
-	_ "github.com/xtls/xray-core/transport/internet/masque"
-	_ "github.com/xtls/xray-core/transport/internet/reality"
-	_ "github.com/xtls/xray-core/transport/internet/splithttp"
-	_ "github.com/xtls/xray-core/transport/internet/tcp"
-	_ "github.com/xtls/xray-core/transport/internet/tls"
-	_ "github.com/xtls/xray-core/transport/internet/udp"
-	_ "github.com/xtls/xray-core/transport/internet/websocket"
-	_ "github.com/xtls/xray-core/transport/internet/xdrive"
+	_ "github.com/xray-protect/xray-protect/transport/internet/grpc"
+	_ "github.com/xray-protect/xray-protect/transport/internet/httpupgrade"
+	_ "github.com/xray-protect/xray-protect/transport/internet/kcp"
+	_ "github.com/xray-protect/xray-protect/transport/internet/masque"
+	_ "github.com/xray-protect/xray-protect/transport/internet/reality"
+	_ "github.com/xray-protect/xray-protect/transport/internet/splithttp"
+	_ "github.com/xray-protect/xray-protect/transport/internet/tcp"
+	_ "github.com/xray-protect/xray-protect/transport/internet/tls"
+	_ "github.com/xray-protect/xray-protect/transport/internet/udp"
+	_ "github.com/xray-protect/xray-protect/transport/internet/websocket"
+	_ "github.com/xray-protect/xray-protect/transport/internet/xdrive"
 
 	// Transport headers
-	_ "github.com/xtls/xray-core/transport/internet/headers/http"
-	_ "github.com/xtls/xray-core/transport/internet/headers/noop"
+	_ "github.com/xray-protect/xray-protect/transport/internet/headers/http"
+	_ "github.com/xray-protect/xray-protect/transport/internet/headers/noop"
 
 	// JSON & TOML & YAML
-	_ "github.com/xtls/xray-core/main/json"
-	_ "github.com/xtls/xray-core/main/toml"
-	_ "github.com/xtls/xray-core/main/yaml"
+	_ "github.com/xray-protect/xray-protect/main/json"
+	_ "github.com/xray-protect/xray-protect/main/toml"
+	_ "github.com/xray-protect/xray-protect/main/yaml"
 
 	// Load config from file or http(s)
-	_ "github.com/xtls/xray-core/main/confloader/external"
+	_ "github.com/xray-protect/xray-protect/main/confloader/external"
 
 	// Commands
-	_ "github.com/xtls/xray-core/main/commands/all"
+	_ "github.com/xray-protect/xray-protect/main/commands/all"
 )

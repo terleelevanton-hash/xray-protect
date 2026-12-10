@@ -7,7 +7,7 @@
 package filter
 
 import (
-	geodata "github.com/xtls/xray-core/common/geodata"
+	geodata "github.com/xray-protect/xray-protect/common/geodata"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	reflect "reflect"

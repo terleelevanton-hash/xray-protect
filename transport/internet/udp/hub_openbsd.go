@@ -5,7 +5,7 @@ package udp
 import (
 	"encoding/binary"
 
-	"github.com/xtls/xray-core/common/net"
+	"github.com/xray-protect/xray-protect/common/net"
 	"golang.org/x/sys/unix"
 )
 

@@ -5,8 +5,8 @@ import (
 	"strings"
 
 	"github.com/robfig/cron/v3"
-	"github.com/xtls/xray-core/app/geodata"
-	"github.com/xtls/xray-core/common/errors"
+	"github.com/xray-protect/xray-protect/app/geodata"
+	"github.com/xray-protect/xray-protect/common/errors"
 	"google.golang.org/protobuf/proto"
 )
 

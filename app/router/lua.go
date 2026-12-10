@@ -4,10 +4,10 @@ import (
 	"runtime"
 	"strings"
 
-	"github.com/xtls/xray-core/common/errors"
-	xlua "github.com/xtls/xray-core/common/lua"
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/features/routing"
+	"github.com/xray-protect/xray-protect/common/errors"
+	xlua "github.com/xray-protect/xray-protect/common/lua"
+	"github.com/xray-protect/xray-protect/common/net"
+	"github.com/xray-protect/xray-protect/features/routing"
 	lua "github.com/yuin/gopher-lua"
 )
 

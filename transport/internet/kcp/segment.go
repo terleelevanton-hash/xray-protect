@@ -3,7 +3,7 @@ package kcp
 import (
 	"encoding/binary"
 
-	"github.com/xtls/xray-core/common/buf"
+	"github.com/xray-protect/xray-protect/common/buf"
 )
 
 // Command is a KCP command that indicate the purpose of a Segment.

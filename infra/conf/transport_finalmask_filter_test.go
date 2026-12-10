@@ -7,10 +7,10 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/xtls/xray-core/common/geodata"
-	. "github.com/xtls/xray-core/infra/conf"
-	"github.com/xtls/xray-core/transport/internet"
-	"github.com/xtls/xray-core/transport/internet/finalmask/filter"
+	"github.com/xray-protect/xray-protect/common/geodata"
+	. "github.com/xray-protect/xray-protect/infra/conf"
+	"github.com/xray-protect/xray-protect/transport/internet"
+	"github.com/xray-protect/xray-protect/transport/internet/finalmask/filter"
 )
 
 func TestFinalMaskFilter(t *testing.T) {

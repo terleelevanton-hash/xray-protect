@@ -7,7 +7,7 @@
 package loopback
 
 import (
-	proxyman "github.com/xtls/xray-core/app/proxyman"
+	proxyman "github.com/xray-protect/xray-protect/app/proxyman"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	reflect "reflect"
