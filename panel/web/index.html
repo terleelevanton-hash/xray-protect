@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xray-protect — панель</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9B%A1%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<!-- ================= AUTH SCREEN ================= -->
+<div id="auth-screen" class="auth-screen hidden">
+  <div class="auth-card">
+    <div class="auth-brand">🛡️ Xray-protect</div>
+    <div class="auth-sub" id="auth-sub">Панель управления</div>
+
+    <form id="setup-form" class="hidden">
+      <h2>Первичная настройка</h2>
+      <p class="muted">Задайте пароль администратора для доступа к панели.</p>
+      <label>Пароль (мин. 8 символов)
+        <input type="password" id="setup-pass" autocomplete="new-password" required minlength="8">
+      </label>
+      <label>Повторите пароль
+        <input type="password" id="setup-pass2" autocomplete="new-password" required minlength="8">
+      </label>
+      <button type="submit" class="btn primary block">Создать администратора</button>
+    </form>
+
+    <form id="login-form" class="hidden">
+      <h2>Вход</h2>
+      <label>Пароль администратора
+        <input type="password" id="login-pass" autocomplete="current-password" required>
+      </label>
+      <button type="submit" class="btn primary block">Войти</button>
+    </form>
+  </div>
+</div>
+
+<!-- ================= APP ================= -->
+<div id="app" class="app hidden">
+  <aside class="sidebar">
+    <div class="brand">🛡️ Xray-protect</div>
+    <nav id="nav">
+      <a href="#/dashboard" data-route="dashboard">📊 Дашборд</a>
+      <a href="#/inbounds" data-route="inbounds">🔌 Инбаунды</a>
+      <a href="#/logs" data-route="logs">📜 Логи</a>
+      <a href="#/config" data-route="config">🧬 Конфигурация</a>
+      <a href="#/settings" data-route="settings">⚙️ Настройки</a>
+    </nav>
+    <div class="sidebar-foot">
+      <div class="core-pill" id="core-pill" title="Состояние ядра">
+        <span class="dot" id="core-dot"></span>
+        <span id="core-text">…</span>
+      </div>
+      <button class="btn ghost small" id="btn-logout">Выйти</button>
+      <div class="version" id="panel-version"></div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <!-- ---------- DASHBOARD ---------- -->
+    <section id="view-dashboard" class="view">
+      <header class="view-head">
+        <h1>Дашборд</h1>
+        <div class="actions">
+          <button class="btn small" id="btn-core-start">▶ Старт</button>
+          <button class="btn small" id="btn-core-stop">⏹ Стоп</button>
+          <button class="btn small" id="btn-core-restart">🔄 Рестарт</button>
+        </div>
+      </header>
+
+      <div class="cards" id="dash-cards">
+        <div class="card"><div class="card-title">Ядро</div><div class="card-value" id="c-core">—</div><div class="card-sub" id="c-core-sub"></div></div>
+        <div class="card"><div class="card-title">Инбаундов</div><div class="card-value" id="c-inbounds">—</div><div class="card-sub">в конфигурации</div></div>
+        <div class="card"><div class="card-title">Клиентов</div><div class="card-value" id="c-clients">—</div><div class="card-sub">всего учёток</div></div>
+        <div class="card"><div class="card-title">Трафик</div><div class="card-value" id="c-traffic">—</div><div class="card-sub"><span id="c-up">↑ 0</span> · <span id="c-down">↓ 0</span></div></div>
+      </div>
+
+      <div class="panel" id="sub-panel">
+        <div class="panel-title">Ссылка подписки</div>
+        <div class="row">
+          <input type="text" id="sub-url" readonly>
+          <button class="btn" data-copy="#sub-url">Копировать</button>
+        </div>
+        <div class="muted small">Импортируйте в клиенты по QR/ссылке. Адрес сервера для генерации ссылок — в настройках.</div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">Трафик по инбаундам</div>
+        <table class="table" id="traffic-table">
+          <thead><tr><th>Инбаунд</th><th>↑ Отдано</th><th>↓ Получено</th></tr></thead>
+          <tbody><tr><td colspan="3" class="muted">нет данных</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ---------- INBOUNDS ---------- -->
+    <section id="view-inbounds" class="view hidden">
+      <header class="view-head">
+        <h1>Инбаунды</h1>
+        <div class="actions">
+          <button class="btn primary" id="btn-inbound-new">＋ Создать инбаунд</button>
+        </div>
+      </header>
+      <div class="panel">
+        <table class="table" id="inbounds-table">
+          <thead><tr><th>Tag</th><th>Протокол</th><th>Порт</th><th>Клиенты</th><th></th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ---------- LOGS ---------- -->
+    <section id="view-logs" class="view hidden">
+      <header class="view-head">
+        <h1>Логи</h1>
+        <div class="actions">
+          <label class="check"><input type="checkbox" id="logs-follow" checked> авто-обновление</label>
+          <button class="btn small" id="btn-logs-refresh">Обновить</button>
+        </div>
+      </header>
+      <div class="panel logs-panel">
+        <pre id="logs-out">загрузка…</pre>
+      </div>
+    </section>
+
+    <!-- ---------- CONFIG ---------- -->
+    <section id="view-config" class="view hidden">
+      <header class="view-head">
+        <h1>Конфигурация ядра</h1>
+        <div class="actions">
+          <button class="btn" id="btn-cfg-check">✓ Проверить</button>
+          <button class="btn" id="btn-cfg-reload">↺ Сбросить</button>
+          <button class="btn primary" id="btn-cfg-apply">💾 Применить</button>
+        </div>
+      </header>
+      <div class="panel">
+        <textarea id="cfg-editor" class="code" spellcheck="false"></textarea>
+        <div class="muted small" id="cfg-status">Формат — JSON конфигурации Xray. Применение перезапускает ядро.</div>
+      </div>
+    </section>
+
+    <!-- ---------- SETTINGS ---------- -->
+    <section id="view-settings" class="view hidden">
+      <header class="view-head"><h1>Настройки</h1></header>
+
+      <div class="panel">
+        <div class="panel-title">Подключение</div>
+        <div class="form-grid">
+          <label>Адрес панели
+            <input type="text" id="s-listen" placeholder="0.0.0.0:2096">
+            <span class="hint">вступает в силу после перезапуска панели</span>
+          </label>
+          <label>Публичный адрес сервера
+            <input type="text" id="s-addr" placeholder="example.com или 1.2.3.4">
+            <span class="hint">используется в сгенерированных ссылках и подписке</span>
+          </label>
+        </div>
+        <label class="check"><input type="checkbox" id="s-autostart"> автозапуск ядра вместе с панелью</label>
+        <div class="form-grid">
+          <label>Уровень логирования ядра
+            <select id="s-loglevel">
+              <option>debug</option><option>info</option><option>warning</option><option>error</option><option>none</option>
+            </select>
+          </label>
+        </div>
+        <button class="btn primary" id="btn-settings-save">Сохранить</button>
+        <span class="muted small" id="settings-note"></span>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">Подписка</div>
+        <div class="row">
+          <input type="text" id="s-suburl" readonly>
+          <button class="btn" data-copy="#s-suburl">Копировать</button>
+          <button class="btn" id="btn-sub-rotate">🔄 Ротация токена</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">Смена пароля</div>
+        <div class="form-grid">
+          <label>Текущий пароль <input type="password" id="s-curpass" autocomplete="current-password"></label>
+          <label>Новый пароль <input type="password" id="s-newpass" autocomplete="new-password" minlength="8"></label>
+        </div>
+        <button class="btn" id="btn-pass-change">Сменить пароль</button>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">О проекте</div>
+        <div class="muted">
+          Xray-protect panel <b id="s-panelver"></b> · ядро на базе
+          <a href="https://github.com/XTLS/Xray-core" target="_blank" rel="noreferrer">XTLS/Xray-core</a>
+          (MPL-2.0) · каталог данных: <code id="s-datadir"></code>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<!-- ================= MODAL ROOT ================= -->
+<div id="modal-root"></div>
+<div id="toasts"></div>
+
+<script src="/app.js"></script>
+</body>
+</html>
