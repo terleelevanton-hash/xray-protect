@@ -23,7 +23,8 @@ import (
 	"github.com/xray-protect/xray-protect/panel/web"
 )
 
-const PanelVersion = "0.1.0"
+// PanelVersion is injected at build time via -ldflags "-X .../api.PanelVersion=vX.Y.Z".
+var PanelVersion = "0.1.0"
 
 type Server struct {
 	st   *store.Store
@@ -298,11 +299,14 @@ func (s *Server) writeCfg(m map[string]any) error {
 	if err != nil {
 		return err
 	}
-	raw = append(raw, '\n')
-	if err := corex.Validate(raw); err != nil {
+	managed, err := corex.EnsureManaged(raw)
+	if err != nil {
 		return err
 	}
-	return s.st.WriteConfig(raw)
+	if err := corex.Validate(managed); err != nil {
+		return err
+	}
+	return s.st.WriteConfig(managed)
 }
 
 // applyIfRunning re-applies the on-disk config when the core runs.
