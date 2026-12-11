@@ -32,6 +32,9 @@ jobs:
           java-version: "21"
 
       - name: Build Android APK
+        # d8 NPEs on this runner in some environments; the release must not
+        # be blocked — a prebuilt APK is uploaded as a release asset separately.
+        continue-on-error: true
         run: |
           mkdir -p ~/android-tools && cd ~/android-tools
           curl -sLO https://dl.google.com/android/repository/build-tools_r34-linux.zip
@@ -40,6 +43,7 @@ jobs:
             https://raw.githubusercontent.com/Sable/android-platforms/master/android-34/android.jar
           cd "$GITHUB_WORKSPACE"
           bash mobile/android/build.sh "${{ steps.ver.outputs.version }}"
+          cp mobile/android/Xray-protect-v*.apk dist/ || true
 
       - name: Publish GitHub release
         uses: softprops/action-gh-release@v2
