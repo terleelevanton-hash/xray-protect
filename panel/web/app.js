@@ -122,8 +122,139 @@ $("#btn-logout").addEventListener("click", async () => {
   showAuth(false);
 });
 
+/* ============ import (external config library) ============ */
+let impState = { url: "", items: [] };
+let impProto = "";
+
+const IMP_EMOJI = { vless: "🛡️", vmess: "⚡", ss: "🔒", trojan: "🐍", hysteria2: "🌀" };
+
+function impFlag(name) {
+  const m = (name || "").match(/[\u{1F1E6}-\u{1F1FF}]{2}/u);
+  return m ? m[0] : null;
+}
+
+async function loadImport() {
+  try {
+    impState = await api("/api/import");
+  } catch (e) {
+    toast(e.message, "err");
+    return;
+  }
+  if (!$("#imp-url").value) $("#imp-url").value = impState.url || "";
+  renderImport();
+}
+
+function impFiltered() {
+  const q = ($("#imp-search").value || "").toLowerCase().trim();
+  return (impState.items || []).filter(
+    (it) =>
+      (!impProto || it.proto === impProto) &&
+      (!q || (it.name || "").toLowerCase().includes(q) || (it.host || "").toLowerCase().includes(q))
+  );
+}
+
+function renderImport() {
+  const meta = $("#imp-meta");
+  if (impState.url && impState.fetched_at) {
+    const d = new Date(impState.fetched_at);
+    meta.textContent = `Источник: ${impState.url} · обновлено ${d.toLocaleString()}`;
+  } else {
+    meta.textContent = "Ссылка ещё не загружалась.";
+  }
+  const all = impState.items || [];
+  const list = impFiltered();
+  $("#imp-count").textContent = `${list.length} / ${all.length}`;
+  const grid = $("#imp-grid");
+  if (!all.length) {
+    grid.innerHTML =
+      '<div class="muted imp-empty">Пока пусто — вставьте ссылку на список конфигов и нажмите «Загрузить»</div>';
+    return;
+  }
+  if (!list.length) {
+    grid.innerHTML = '<div class="muted imp-empty">Ничего не найдено</div>';
+    return;
+  }
+  grid.innerHTML = list
+    .slice(0, 600)
+    .map((it) => {
+      const idx = all.indexOf(it);
+      const flag = impFlag(it.name);
+      const tags = [it.security, it.transport].filter(Boolean);
+      return `<div class="imp-card" data-imp-idx="${idx}" title="Нажмите, чтобы скопировать ссылку">
+        <div class="imp-card-top">
+          <span class="imp-ico">${flag || IMP_EMOJI[it.proto] || "🔗"}</span>
+          <span class="proto-badge p-${esc(it.proto || "x")}">${esc((it.proto || "?").toUpperCase())}</span>
+          <button class="btn small ghost imp-copy" data-imp-idx="${idx}" title="Скопировать">⧉</button>
+        </div>
+        <div class="imp-name">${esc(it.name || it.host || "без имени")}</div>
+        <div class="imp-host">${esc(it.host || "")}${it.port ? ":" + esc(it.port) : ""}</div>
+        <div class="imp-tags">${tags.map((t) => `<span>${esc(t)}</span>`).join("")}</div>
+      </div>`;
+    })
+    .join("");
+}
+
+$("#btn-imp-load").addEventListener("click", async () => {
+  const url = $("#imp-url").value.trim();
+  if (!url) return toast("Вставьте ссылку на список конфигов", "err");
+  const btn = $("#btn-imp-load");
+  btn.disabled = true;
+  btn.textContent = "⏳ Загрузка…";
+  try {
+    const st = await api("/api/import", "POST", { url });
+    impState = st;
+    renderImport();
+    toast(`Импортировано конфигов: ${st.items.length}`, "ok");
+  } catch (e) {
+    toast(e.message, "err");
+  } finally {
+    btn.disabled = false;
+    btn.textContent = "Загрузить";
+  }
+});
+
+$("#btn-imp-copyall").addEventListener("click", () => {
+  const list = impFiltered();
+  if (!list.length) return toast("Нечего копировать", "err");
+  copyText(list.map((i) => i.raw).join("\n"));
+  toast(`Скопировано ссылок: ${list.length}`, "ok");
+});
+
+$("#btn-imp-clear").addEventListener("click", async () => {
+  if (!confirm("Очистить список импортированных конфигов?")) return;
+  try {
+    impState = await api("/api/import", "DELETE");
+    $("#imp-url").value = "";
+    $("#imp-search").value = "";
+    renderImport();
+    toast("Список очищен", "ok");
+  } catch (e) {
+    toast(e.message, "err");
+  }
+});
+
+$("#imp-search").addEventListener("input", renderImport);
+
+$("#imp-chips").addEventListener("click", (e) => {
+  const b = e.target.closest(".chip");
+  if (!b) return;
+  impProto = b.dataset.proto || "";
+  $$("#imp-chips .chip").forEach((c) => c.classList.toggle("active", c === b));
+  renderImport();
+});
+
+$("#imp-grid").addEventListener("click", (e) => {
+  const el = e.target.closest("[data-imp-idx]");
+  if (!el) return;
+  const it = impState.items[+el.dataset.impIdx];
+  if (it) {
+    copyText(it.raw);
+    toast("Ссылка скопирована", "ok");
+  }
+});
+
 /* ============ router ============ */
-const routes = ["dashboard", "inbounds", "logs", "config", "settings"];
+const routes = ["dashboard", "inbounds", "import", "logs", "config", "settings"];
 let timers = [];
 
 function clearTimers() { timers.forEach(clearInterval); timers = []; }
@@ -137,6 +268,7 @@ function route() {
   $$("#nav a").forEach((a) => a.classList.toggle("active", a.dataset.route === route));
   if (route === "dashboard") { loadDashboard(); timers.push(setInterval(loadDashboard, 8000)); }
   if (route === "inbounds") loadInbounds();
+  if (route === "import") loadImport();
   if (route === "logs") { loadLogs(); timers.push(setInterval(() => { if ($("#logs-follow").checked) loadLogs(); }, 3000)); }
   if (route === "config") loadConfig();
   if (route === "settings") loadSettings();

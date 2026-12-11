@@ -50,6 +50,7 @@
     <nav id="nav">
       <a href="#/dashboard" data-route="dashboard">📊 Дашборд</a>
       <a href="#/inbounds" data-route="inbounds">🔌 Инбаунды</a>
+      <a href="#/import" data-route="import">📥 Импорт</a>
       <a href="#/logs" data-route="logs">📜 Логи</a>
       <a href="#/config" data-route="config">🧬 Конфигурация</a>
       <a href="#/settings" data-route="settings">⚙️ Настройки</a>
@@ -133,7 +134,40 @@
     </section>
 
     <!-- ---------- CONFIG ---------- -->
-    <section id="view-config" class="view hidden">
+    <section id="view-import" class="view hidden">
+  <header class="view-head">
+    <h1>Импорт конфигов</h1>
+    <div class="actions">
+      <button class="btn small" id="btn-imp-copyall" title="Скопировать все ссылки текущего фильтра">⧉ Копировать все</button>
+      <button class="btn small danger" id="btn-imp-clear">Очистить</button>
+    </div>
+  </header>
+
+  <div class="panel">
+    <div class="panel-title">Источник — ссылка на список конфигов</div>
+    <div class="row">
+      <input type="text" id="imp-url" placeholder="https://raw.githubusercontent.com/.../verified_configs.txt">
+      <button class="btn primary" id="btn-imp-load">Загрузить</button>
+    </div>
+    <span class="hint" id="imp-meta">Ссылка ещё не загружалась.</span>
+  </div>
+
+  <div class="panel imp-toolbar">
+    <input type="text" id="imp-search" placeholder="Поиск: имя, хост…">
+    <div class="chips" id="imp-chips">
+      <button class="chip active" data-proto="">Все</button>
+      <button class="chip" data-proto="vless">VLESS</button>
+      <button class="chip" data-proto="vmess">VMess</button>
+      <button class="chip" data-proto="ss">SS</button>
+      <button class="chip" data-proto="trojan">Trojan</button>
+    </div>
+    <span class="muted small" id="imp-count"></span>
+  </div>
+
+  <div class="imp-grid" id="imp-grid"></div>
+</section>
+
+<section id="view-config" class="view hidden">
       <header class="view-head">
         <h1>Конфигурация ядра</h1>
         <div class="actions">

@@ -189,6 +189,54 @@ label input, label select { display: block; width: 100%; margin-top: 5px; }
 .toast.err { border-left-color: var(--red); }
 @keyframes slidein { from { transform: translateY(8px); opacity: 0; } to { transform: none; opacity: 1; } }
 
+/* ---------- import ---------- */
+.imp-toolbar { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.imp-toolbar input { flex: 1; min-width: 180px; }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.chip {
+  background: var(--bg2); border: 1px solid var(--border); color: var(--muted);
+  padding: 5px 13px; border-radius: 999px; cursor: pointer;
+  font-size: 12px; font-weight: 600; font-family: inherit;
+}
+.chip:hover { border-color: var(--accent); color: var(--text); }
+.chip.active { background: var(--accent2); border-color: var(--accent2); color: #fff; }
+
+.imp-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px;
+}
+.imp-empty { grid-column: 1 / -1; text-align: center; padding: 44px 0; }
+.imp-card {
+  background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+  padding: 13px 15px; cursor: pointer;
+  transition: border-color .12s, transform .12s;
+}
+.imp-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+.imp-card-top { display: flex; align-items: center; gap: 8px; }
+.imp-ico { font-size: 20px; line-height: 1; }
+.imp-copy { margin-left: auto; }
+.proto-badge {
+  font-size: 10px; font-weight: 800; letter-spacing: .06em; padding: 3px 8px;
+  border-radius: 6px; font-family: var(--mono);
+}
+.p-vless { background: rgba(77, 163, 255, .15); color: #6cb6ff; }
+.p-vmess { background: rgba(63, 185, 80, .15); color: #56d364; }
+.p-ss { background: rgba(163, 113, 247, .15); color: #b48cff; }
+.p-trojan { background: rgba(248, 81, 73, .15); color: #ff7b72; }
+.p-hysteria2 { background: rgba(210, 153, 34, .15); color: #e3b341; }
+.imp-name {
+  margin-top: 9px; font-weight: 600; font-size: 13.5px;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.imp-host {
+  color: var(--muted); font-size: 12px; font-family: var(--mono); margin-top: 2px;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.imp-tags { display: flex; gap: 5px; margin-top: 8px; flex-wrap: wrap; }
+.imp-tags span {
+  font-size: 10px; background: var(--bg2); border: 1px solid var(--border);
+  color: var(--muted); padding: 2px 7px; border-radius: 5px; font-family: var(--mono);
+}
+
 @media (max-width: 800px) {
   .app { flex-direction: column; }
   .sidebar { width: 100%; flex: none; height: auto; position: static; flex-direction: row; align-items: center; gap: 10px; flex-wrap: wrap; }
