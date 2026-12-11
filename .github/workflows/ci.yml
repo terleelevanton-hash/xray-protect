@@ -47,7 +47,7 @@ jobs:
           go-version-file: go.mod
       - name: Cross-build packages
         run: bash scripts/build-release.sh 0.1.0
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: packages
           path: dist/*
