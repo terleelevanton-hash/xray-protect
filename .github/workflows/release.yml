@@ -26,6 +26,11 @@ jobs:
       - name: Generate RELEASE.json
         run: python3 scripts/gen-manifest.py "${{ steps.ver.outputs.version }}"
 
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
       - name: Build Android APK
         run: |
           mkdir -p ~/android-tools && cd ~/android-tools
