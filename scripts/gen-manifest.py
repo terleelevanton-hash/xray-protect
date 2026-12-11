@@ -12,7 +12,7 @@ from datetime import date
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
-REPO_URL = "https://github.com/xray-protect/xray-protect"
+REPO_URL = "https://github.com/terleelevanton-hash/xray-protect"
 
 version = sys.argv[1] if len(sys.argv) > 1 else "0.1.0"
 

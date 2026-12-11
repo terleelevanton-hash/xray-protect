@@ -1,6 +1,6 @@
 [Unit]
 Description=Xray-protect web panel
-Documentation=https://github.com/xray-protect/xray-protect
+Documentation=https://github.com/terleelevanton-hash/xray-protect
 After=network-online.target
 Wants=network-online.target
 

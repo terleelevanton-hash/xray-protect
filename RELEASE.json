@@ -1,8 +1,8 @@
 {
   "name": "Xray-protect",
   "version": "0.1.0",
-  "released_at": "2026-12-10",
-  "source": "https://github.com/xray-protect/xray-protect",
+  "released_at": "2026-12-11",
+  "source": "https://github.com/terleelevanton-hash/xray-protect",
   "core": {
     "version": "26.11.9",
     "based_on": "XTLS/Xray-core",
@@ -12,8 +12,8 @@
     "version": "0.1.0"
   },
   "install": {
-    "linux": "https://github.com/xray-protect/xray-protect/releases/download/v0.1.0/xray-protect-0.1.0-linux-amd64.tar.gz",
-    "docs": "https://github.com/xray-protect/xray-protect#быстрый-старт"
+    "linux": "https://github.com/terleelevanton-hash/xray-protect/releases/download/v0.1.0/xray-protect-0.1.0-linux-amd64.tar.gz",
+    "docs": "https://github.com/terleelevanton-hash/xray-protect#быстрый-старт"
   },
   "artifacts": [
     {
@@ -22,7 +22,7 @@
       "arch": "amd64",
       "size": 24500204,
       "sha256": "9a9aaf78da6059b3c9d834ae454aeda67eea66d4f057e00b9389291b3f50dd6e",
-      "url": "https://github.com/xray-protect/xray-protect/releases/download/v0.1.0/xray-protect-0.1.0-darwin-amd64.tar.gz"
+      "url": "https://github.com/terleelevanton-hash/xray-protect/releases/download/v0.1.0/xray-protect-0.1.0-darwin-amd64.tar.gz"
     },
     {
       "name": "xray-protect-0.1.0-darwin-arm64.tar.gz",
@@ -30,7 +30,7 @@
       "arch": "arm64",
       "size": 22482625,
       "sha256": "a6adedab56e648864ffeb0534a973d27f0b42131ac2b058aa3efb514ccbd0025",
-      "url": "https://github.com/xray-protect/xray-protect/releases/download/v0.1.0/xray-protect-0.1.0-darwin-arm64.tar.gz"
+      "url": "https://github.com/terleelevanton-hash/xray-protect/releases/download/v0.1.0/xray-protect-0.1.0-darwin-arm64.tar.gz"
     },
     {
       "name": "xray-protect-0.1.0-linux-amd64.tar.gz",
@@ -38,7 +38,7 @@
       "arch": "amd64",
       "size": 24915668,
       "sha256": "42268c30a97d1a9a2f157411549d1e342d2493f9ecc792510e03f7adee98781b",
-      "url": "https://github.com/xray-protect/xray-protect/releases/download/v0.1.0/xray-protect-0.1.0-linux-amd64.tar.gz"
+      "url": "https://github.com/terleelevanton-hash/xray-protect/releases/download/v0.1.0/xray-protect-0.1.0-linux-amd64.tar.gz"
     },
     {
       "name": "xray-protect-0.1.0-linux-arm64.tar.gz",
@@ -46,7 +46,7 @@
       "arch": "arm64",
       "size": 22309091,
       "sha256": "f79161a94621d1c0235dd4658fc12413032b6c636e0e6550af4ff279223c8d4b",
-      "url": "https://github.com/xray-protect/xray-protect/releases/download/v0.1.0/xray-protect-0.1.0-linux-arm64.tar.gz"
+      "url": "https://github.com/terleelevanton-hash/xray-protect/releases/download/v0.1.0/xray-protect-0.1.0-linux-arm64.tar.gz"
     },
     {
       "name": "xray-protect-0.1.0-windows-amd64.zip",
@@ -54,7 +54,7 @@
       "arch": "amd64",
       "size": 24446299,
       "sha256": "7f5de34f58f46ce7c1035ee733ba51c12f18e2b258c66d131de61cbdf0edd02b",
-      "url": "https://github.com/xray-protect/xray-protect/releases/download/v0.1.0/xray-protect-0.1.0-windows-amd64.zip"
+      "url": "https://github.com/terleelevanton-hash/xray-protect/releases/download/v0.1.0/xray-protect-0.1.0-windows-amd64.zip"
     }
   ]
 }

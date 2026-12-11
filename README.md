@@ -31,7 +31,7 @@ chmod +x xray-protect xray-protect-panel
 ### Сборка из исходников
 
 ```bash
-git clone https://github.com/xray-protect/xray-protect.git
+git clone https://github.com/terleelevanton-hash/xray-protect.git
 cd xray-protect
 
 # ядро
