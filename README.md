@@ -69,7 +69,9 @@ bash scripts/build-release.sh 0.1.0
 | **Xray-protect для Android** | Android 7.0+ | APK-оболочка с адресной строкой: подключается к вашей панели по LAN/интернету (`com.xrayprotect.app`) |
 | **PWA** | Android, iPhone, iPad | Панель — Progressive Web App: в мобильном браузере «Установить приложение» / «На экран „Домой"» — иконка на главном экране, работа без адресной строки |
 
-Сборки с суффиксом **windows7** (пакет и desktop exe) собраны патченным Go SDK [XTLS/go-win7](https://github.com/XTLS/go-win7) — это единственные сборки, запускающиеся на Windows 7 SP1; обычные пакеты требуют Windows 10+. Для iPhone без App Store: PWA из Safari даёт тот же интерфейс, что и приложение.
+Сборки с суффиксом **windows7** (пакет и desktop exe) собраны патченным Go SDK [XTLS/go-win7](https://github.com/XTLS/go-win7) — это единственные сборки, запускающиеся на Windows 7 SP1; обычные пакеты требуют Windows 10+.
+
+📖 **Пошаговая инструкция по запуску на Windows 11:** [docs/windows11-guide.md](docs/windows11-guide.md) — скачивание, SmartScreen, первичная настройка, меню трея, автозапуск, файловый доступ с телефона. Для iPhone без App Store: PWA из Safari даёт тот же интерфейс, что и приложение.
 Сборка IPA требует macOS + Xcode и пока не входит в релизы.
 
 ## Панель управления
