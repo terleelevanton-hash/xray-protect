@@ -31,7 +31,8 @@ jobs:
         with:
           go-version-file: panel/go.mod
       - name: Build panel
-        run: go build ./...
+        # desktop/ is Windows-only (systray needs CGO/appindicator on Linux)
+        run: go build ./internal/...
       - name: Vet panel
         # desktop package is Windows-only (systray needs the Windows backend)
         run: |
