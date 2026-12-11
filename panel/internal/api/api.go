@@ -782,7 +782,10 @@ func (s *Server) handleStatic(w http.ResponseWriter, r *http.Request) {
 	if name == "" {
 		name = "index.html"
 	}
-	if name != "index.html" && name != "app.js" && name != "style.css" {
+	switch name {
+	case "index.html", "app.js", "style.css", "manifest.webmanifest", "sw.js",
+		"icon-192.png", "icon-512.png", "icon-180.png":
+	default:
 		http.NotFound(w, r)
 		return
 	}
@@ -798,6 +801,13 @@ func (s *Server) handleStatic(w http.ResponseWriter, r *http.Request) {
 		w.Header().Set("Content-Type", "application/javascript; charset=utf-8")
 	case strings.HasSuffix(name, ".css"):
 		w.Header().Set("Content-Type", "text/css; charset=utf-8")
+	case strings.HasSuffix(name, ".webmanifest"):
+		w.Header().Set("Content-Type", "application/manifest+json; charset=utf-8")
+	case strings.HasSuffix(name, ".png"):
+		w.Header().Set("Content-Type", "image/png")
+	}
+	if name == "sw.js" {
+		w.Header().Set("Cache-Control", "no-cache")
 	}
 	w.Write(data)
 }

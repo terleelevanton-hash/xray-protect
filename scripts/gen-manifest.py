@@ -18,20 +18,35 @@ version = sys.argv[1] if len(sys.argv) > 1 else "0.1.0"
 
 artifacts = []
 for path in sorted(DIST.iterdir()):
-    if path.suffix not in (".gz", ".zip"):
-        continue
-    m = re.match(
-        r"xray-protect-(?P<ver>\d+\.\d+\.\d+)-(?P<os>[a-z]+)-(?P<arch>[a-z0-9]+)"
-        r"(?P<ext>\.tar\.gz|\.zip)$",
-        path.name,
-    )
-    if not m:
+    kind = None
+    platform = arch = None
+    if path.suffix == ".apk":
+        m = re.match(r"Xray-protect-v(?P<ver>\d+\.\d+\.\d+)\.apk$", path.name)
+        if m:
+            kind, platform, arch = "android-app", "android", "universal"
+    elif path.name.startswith("xray-protect-desktop-") and path.suffix == ".exe":
+        m = re.match(
+            r"xray-protect-desktop-v\d+\.\d+\.\d+-(?P<os>[a-z]+)-(?P<arch>[a-z0-9]+)\.exe$",
+            path.name,
+        )
+        if m:
+            kind, platform, arch = "desktop-app", m.group("os"), m.group("arch")
+    elif path.suffix in (".gz", ".zip"):
+        m = re.match(
+            r"xray-protect-(?P<ver>\d+\.\d+\.\d+)-(?P<os>[a-z]+)-(?P<arch>[a-z0-9]+)"
+            r"(?P<ext>\.tar\.gz|\.zip)$",
+            path.name,
+        )
+        if m:
+            kind, platform, arch = "core+panel-bundle", m.group("os"), m.group("arch")
+    if not kind:
         continue
     data = path.read_bytes()
     artifacts.append({
         "name": path.name,
-        "platform": m.group("os"),
-        "arch": m.group("arch"),
+        "kind": kind,
+        "platform": platform,
+        "arch": arch,
         "size": len(data),
         "sha256": hashlib.sha256(data).hexdigest(),
         "url": f"{REPO_URL}/releases/download/v{version}/{path.name}",

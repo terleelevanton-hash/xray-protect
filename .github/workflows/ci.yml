@@ -33,7 +33,10 @@ jobs:
       - name: Build panel
         run: go build ./...
       - name: Vet panel
-        run: go vet ./...
+        # desktop package is Windows-only (systray needs the Windows backend)
+        run: |
+          go vet ./internal/... .
+          GOOS=windows GOARCH=amd64 go vet ./desktop/
       - name: Format check
         run: test -z "$(gofmt -l .)"
 
