@@ -26,12 +26,24 @@ jobs:
       - name: Generate RELEASE.json
         run: python3 scripts/gen-manifest.py "${{ steps.ver.outputs.version }}"
 
+      - name: Build Android APK
+        run: |
+          mkdir -p ~/android-tools && cd ~/android-tools
+          curl -sLO https://dl.google.com/android/repository/build-tools_r34-linux.zip
+          unzip -q build-tools_r34-linux.zip -d bt
+          curl -sLo android.jar \
+            https://raw.githubusercontent.com/Sable/android-platforms/master/android-34/android.jar
+          cd "$GITHUB_WORKSPACE"
+          bash mobile/android/build.sh "${{ steps.ver.outputs.version }}"
+
       - name: Publish GitHub release
         uses: softprops/action-gh-release@v2
         with:
           files: |
             dist/*.tar.gz
             dist/*.zip
+            dist/*.exe
+            dist/*.apk
             dist/SHA256SUMS
             RELEASE.json
           generate_release_notes: true
