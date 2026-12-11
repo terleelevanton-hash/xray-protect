@@ -32,7 +32,7 @@ jobs:
       - name: Generate RELEASE.json
         run: python3 scripts/gen-manifest.py "${{ steps.ver.outputs.version }}"
 
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: "21"
