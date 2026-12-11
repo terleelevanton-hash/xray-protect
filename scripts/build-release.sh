@@ -84,6 +84,12 @@ if [ -f "$APK_SRC" ]; then
   echo ">>> android apk"
 fi
 
+# Windows 7 builds with the patched Go SDK (github.com/XTLS/go-win7);
+# runs only when the SDK is present at $GO7 or /tmp/go7/bin/go.
+if [ -x "${GO7:-/tmp/go7/bin/go}" ]; then
+  bash scripts/build-win7.sh "$VERSION"
+fi
+
 shopt -s nullglob
 arts=("$DIST"/*.tar.gz "$DIST"/*.zip "$DIST"/*.apk "$DIST"/xray-protect-desktop-*.exe)
 (cd "$DIST" && sha256sum "${arts[@]##*/}" > SHA256SUMS)

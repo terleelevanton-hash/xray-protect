@@ -26,14 +26,14 @@ for path in sorted(DIST.iterdir()):
             kind, platform, arch = "android-app", "android", "universal"
     elif path.name.startswith("xray-protect-desktop-") and path.suffix == ".exe":
         m = re.match(
-            r"xray-protect-desktop-v\d+\.\d+\.\d+-(?P<os>[a-z]+)-(?P<arch>[a-z0-9]+)\.exe$",
+            r"xray-protect-desktop-v\d+\.\d+\.\d+-(?P<os>[a-z0-9]+)-(?P<arch>[a-z0-9]+)\.exe$",
             path.name,
         )
         if m:
             kind, platform, arch = "desktop-app", m.group("os"), m.group("arch")
     elif path.suffix in (".gz", ".zip"):
         m = re.match(
-            r"xray-protect-(?P<ver>\d+\.\d+\.\d+)-(?P<os>[a-z]+)-(?P<arch>[a-z0-9]+)"
+            r"xray-protect-(?P<ver>\d+\.\d+\.\d+)-(?P<os>[a-z0-9]+)-(?P<arch>[a-z0-9]+)"
             r"(?P<ext>\.tar\.gz|\.zip)$",
             path.name,
         )

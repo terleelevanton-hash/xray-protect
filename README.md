@@ -53,9 +53,11 @@ bash scripts/build-release.sh 0.1.0
 | macOS | Apple Silicon | `xray-protect-0.1.0-darwin-arm64.tar.gz` |
 | macOS | Intel | `xray-protect-0.1.0-darwin-amd64.tar.gz` |
 | Windows | x64 | `xray-protect-0.1.0-windows-amd64.zip` |
+| Windows 7 SP1+ | x64 | `xray-protect-0.1.0-windows7-amd64.zip` |
 | Windows | ARM64 | `xray-protect-0.1.0-windows-arm64.zip` |
 | Android | universal | [`Xray-protect-v0.1.0.apk`](../../releases) |
 | Windows | x64 (tray-приложение) | [`xray-protect-desktop-v0.1.0-windows-amd64.exe`](../../releases) |
+| Windows 7 SP1+ | x64 (tray-приложение) | [`xray-protect-desktop-v0.1.0-windows7-amd64.exe`](../../releases) |
 
 Актуальные ссылки, версии и SHA-256 — в [`RELEASE.json`](RELEASE.json) и на [странице релизов](../../releases).
 
@@ -63,11 +65,11 @@ bash scripts/build-release.sh 0.1.0
 
 | Приложение | Платформа | Описание |
 | :-- | :-- | :-- |
-| **Xray-protect Desktop** | Windows 10/11 (x64, ARM64) | Нативное tray-приложение: ядро и панель встроены в один `.exe`, иконка в трее, автозапуск ядра, «Открыть панель» в браузере, старт/стоп/рестарт ядра из меню, без консольного окна |
+| **Xray-protect Desktop** | Windows 7 SP1 – Windows 11 (x64, ARM64) | Нативное tray-приложение: ядро и панель встроены в один `.exe`, иконка в трее, автозапуск ядра, «Открыть панель» в браузере, старт/стоп/рестарт ядра из меню, без консольного окна |
 | **Xray-protect для Android** | Android 7.0+ | APK-оболочка с адресной строкой: подключается к вашей панели по LAN/интернету (`com.xrayprotect.app`) |
 | **PWA** | Android, iPhone, iPad | Панель — Progressive Web App: в мобильном браузере «Установить приложение» / «На экран „Домой"» — иконка на главном экране, работа без адресной строки |
 
-Для iPhone без App Store: PWA из Safari даёт тот же интерфейс, что и приложение.
+Сборки с суффиксом **windows7** (пакет и desktop exe) собраны патченным Go SDK [XTLS/go-win7](https://github.com/XTLS/go-win7) — это единственные сборки, запускающиеся на Windows 7 SP1; обычные пакеты требуют Windows 10+. Для iPhone без App Store: PWA из Safari даёт тот же интерфейс, что и приложение.
 Сборка IPA требует macOS + Xcode и пока не входит в релизы.
 
 ## Панель управления
