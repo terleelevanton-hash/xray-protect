@@ -41,4 +41,5 @@ jobs:
             : > /tmp/SHA256SUMS.new
           fi
           (cd dist && sha256sum "$ZIP" "$EXE") >> /tmp/SHA256SUMS.new
-          gh release upload "v${V}" "dist/${ZIP}" "dist/${EXE}" /tmp/SHA256SUMS.new --clobber
+          mv /tmp/SHA256SUMS.new /tmp/SHA256SUMS
+          gh release upload "v${V}" "dist/${ZIP}" "dist/${EXE}" /tmp/SHA256SUMS --clobber
