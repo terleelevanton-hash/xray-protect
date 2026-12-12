@@ -809,9 +809,10 @@ func (s *Server) handleStatic(w http.ResponseWriter, r *http.Request) {
 	case strings.HasSuffix(name, ".png"):
 		w.Header().Set("Content-Type", "image/png")
 	}
-	if name == "sw.js" {
-		w.Header().Set("Cache-Control", "no-cache")
-	}
+	// The UI is embedded in the binary: every new build ships a new UI.
+	// Without no-cache a browser may keep serving a stale app.js and hide
+	// sections that were added in a later build.
+	w.Header().Set("Cache-Control", "no-cache")
 	w.Write(data)
 }
 
