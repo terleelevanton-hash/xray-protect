@@ -1,7 +1,7 @@
 {
   "name": "Xray-protect",
   "version": "0.1.0",
-  "released_at": "2026-12-11",
+  "released_at": "2026-12-12",
   "source": "https://github.com/terleelevanton-hash/xray-protect",
   "core": {
     "version": "26.11.9",
@@ -30,8 +30,8 @@
       "kind": "core+panel-bundle",
       "platform": "darwin",
       "arch": "amd64",
-      "size": 24852703,
-      "sha256": "8188fb4b837f958a2de177e2309110c31ba38b05dc127960f6a8784e36f6ef43",
+      "size": 24862040,
+      "sha256": "3683f623a528df891542e2a33b4665d112f1663422831f454f15b712de330475",
       "url": "https://github.com/terleelevanton-hash/xray-protect/releases/download/v0.1.0/xray-protect-0.1.0-darwin-amd64.tar.gz"
     },
     {
@@ -39,8 +39,8 @@
       "kind": "core+panel-bundle",
       "platform": "darwin",
       "arch": "arm64",
-      "size": 22845469,
-      "sha256": "bf0e76778021d879702d4036348aa6a62c143e0fcb7d08048386fee9c8c235dc",
+      "size": 22845608,
+      "sha256": "a0b481f5cea43e9c7b8455bd3146294586f041fe6e9b5b0e5a7942cda11e366e",
       "url": "https://github.com/terleelevanton-hash/xray-protect/releases/download/v0.1.0/xray-protect-0.1.0-darwin-arm64.tar.gz"
     },
     {
@@ -48,8 +48,8 @@
       "kind": "core+panel-bundle",
       "platform": "linux",
       "arch": "amd64",
-      "size": 25269445,
-      "sha256": "6ec3c5e410191471366ad4838091fabb8076f3b0aaf42b1389c9571a15640285",
+      "size": 25277970,
+      "sha256": "d109cb40cd271bb810c49133549a2052323a29862f3df9564a83f2cc26a65ff1",
       "url": "https://github.com/terleelevanton-hash/xray-protect/releases/download/v0.1.0/xray-protect-0.1.0-linux-amd64.tar.gz"
     },
     {
@@ -57,8 +57,8 @@
       "kind": "core+panel-bundle",
       "platform": "linux",
       "arch": "arm64",
-      "size": 22661736,
-      "sha256": "bbbbc83483f09dc462642f3caed50bb8d6cb7d4b74dcd02d350c8cf0e2371355",
+      "size": 22669666,
+      "sha256": "cf529dea87725541425d4342ed266861be95b4482aba0315ea726cb8a2a82b58",
       "url": "https://github.com/terleelevanton-hash/xray-protect/releases/download/v0.1.0/xray-protect-0.1.0-linux-arm64.tar.gz"
     },
     {
@@ -66,8 +66,8 @@
       "kind": "core+panel-bundle",
       "platform": "windows",
       "arch": "amd64",
-      "size": 37559846,
-      "sha256": "1c0facd2b2c183fdce901cdc51ccc54e85a7a88dd10126b2d7d9ea0697bd8a65",
+      "size": 37575188,
+      "sha256": "9f2bdd4b39b7452b580c089a84d5a31b0b9f0e14b8950c3fde8554cabc0fb817",
       "url": "https://github.com/terleelevanton-hash/xray-protect/releases/download/v0.1.0/xray-protect-0.1.0-windows-amd64.zip"
     },
     {
@@ -75,17 +75,26 @@
       "kind": "core+panel-bundle",
       "platform": "windows",
       "arch": "arm64",
-      "size": 33386159,
-      "sha256": "e92d006678a33071340f9c6b0ac3b7a18de7f604b0c5303d70c65f248b95ebdf",
+      "size": 33399972,
+      "sha256": "1094a1f3503c4270ef3bc62719c5f0281e74080888cfade62910bc60bee58549",
       "url": "https://github.com/terleelevanton-hash/xray-protect/releases/download/v0.1.0/xray-protect-0.1.0-windows-arm64.zip"
+    },
+    {
+      "name": "xray-protect-0.1.0-windows7-amd64.zip",
+      "kind": "core+panel-bundle",
+      "platform": "windows7",
+      "arch": "amd64",
+      "size": 37618724,
+      "sha256": "677b2a38403a53b444394b5f21a2419d984cb3c515754aade727f42c8575adbd",
+      "url": "https://github.com/terleelevanton-hash/xray-protect/releases/download/v0.1.0/xray-protect-0.1.0-windows7-amd64.zip"
     },
     {
       "name": "xray-protect-desktop-v0.1.0-windows-amd64.exe",
       "kind": "desktop-app",
       "platform": "windows",
       "arch": "amd64",
-      "size": 33155584,
-      "sha256": "f3a3a762e43dae39c12951b1875638fcd8ab02c25fd6386ca95939b61873a743",
+      "size": 33183744,
+      "sha256": "7bd5e67099d9ef31840f1338ed6ca186dab258a0302fbe481972feb7e57a60d6",
       "url": "https://github.com/terleelevanton-hash/xray-protect/releases/download/v0.1.0/xray-protect-desktop-v0.1.0-windows-amd64.exe"
     },
     {
@@ -93,9 +102,18 @@
       "kind": "desktop-app",
       "platform": "windows",
       "arch": "arm64",
-      "size": 30472192,
-      "sha256": "e4a7e8be095ebfb83b53dae37f9e00d3c41b1e65ccf4295d5b6d993e5fc3eac6",
+      "size": 30497792,
+      "sha256": "9a13bb04eb63fd939247d968456e97bd82446fd8537943b5a066047d0236dc3e",
       "url": "https://github.com/terleelevanton-hash/xray-protect/releases/download/v0.1.0/xray-protect-desktop-v0.1.0-windows-arm64.exe"
+    },
+    {
+      "name": "xray-protect-desktop-v0.1.0-windows7-amd64.exe",
+      "kind": "desktop-app",
+      "platform": "windows7",
+      "arch": "amd64",
+      "size": 33210880,
+      "sha256": "5aba0882973372beb32cccc21f65ccaad8ceeb16fea0b59a064743585dd4e737",
+      "url": "https://github.com/terleelevanton-hash/xray-protect/releases/download/v0.1.0/xray-protect-desktop-v0.1.0-windows7-amd64.exe"
     }
   ]
 }
